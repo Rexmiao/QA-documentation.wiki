@@ -1,6 +1,5 @@
 
 ### Annotation Page
----
 User makes annotation in this page. To aid in this process, a number of common image annotation tools are provided, such as 
 brushes and erasers of various sizes, along with polygon style annotation tools and region filling tools. Deep learning model 
 can be trained after certain amount of training and testing samples are added to the dataset. 
@@ -8,7 +7,8 @@ The webpage will update to show deep learning output. User switches layers to vi
 We are presenting a brief introduction to each function.
 ![Annotation Page UI](images/Annotation_Page_UI.png)
 
-#### gitNavigation Bar
+#### Navigation Bar
+---
 The *Navigation Bar* consists of function buttons, layer switches, and status indicators. 
 
 ![Annotation Page Navigation Bar](images/Annotation_Page_Navigation_Bar.png)
@@ -44,6 +44,7 @@ turn to *yellow*, generating the prediction layer suggested by the new model. A 
 suggestion of the new model is ready to use.
 
 #### Information Window
+---
 The *Information Window* contains meta data information for the image tile. 
 
 ![Annotation Page Information_Window](images/Annotation_Page_Information_Window.png)
@@ -55,6 +56,7 @@ the *Zoom factor* can zoom in/out the annotation page. The user can view the ima
 
 The user can show/hide the *information Window* in the *status indicators* bar
 #### Annotation Window
+---
 *Annotation Window* is where the user makes annotation by adaptively utilizing various annotation tool provide by QA.
 First, user selects a square region which is then loaded into the high magnification *Annotation Window*. 
 Then, the user annotates positive regions in turquoise and non-target areas in fuchsia using common image markup tools.
