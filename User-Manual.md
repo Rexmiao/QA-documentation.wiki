@@ -1,5 +1,4 @@
-### User Manual
- We provide a step-by-step user manual here.
+We provide a step-by-step user manual here.
 ##### 1. Divide Whole Slide Images into image tiles
 Open *cli* folder and use *extract_tiles_from_wsi_openslide.py* to divide WSI into smaller tiles
 ```
