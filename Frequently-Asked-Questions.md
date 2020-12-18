@@ -1,3 +1,5 @@
+We collect questions and feedbacks from [Forum](https://github.com/Rexmiao/QA-documentation/wiki/Forum), and sorted them into a FAQ section here:
+
 ## How to Install PyTorch?
 ---
 The general guides for installing Pytorch can be summarized as following:
