@@ -22,7 +22,7 @@ The user could change the portnumber in the *config.ini* file.
 </div>
 
 ##### 5. Follow instruction on the page: Make Patches, (Re)train Model 0, Embed Patches, View Embedding
-The image shows that the user is waiting when QA trains for the [AutoEncoder](http://hawking.case.edu:3030/deeplearning/quick_annotator/blob/master/wiki.md#retrain-model-0)
+The image shows that the user is waiting when QA trains for the [AutoEncoder](https://github.com/Rexmiao/QA-documentation/wiki/Image-List-Page#retrain-model-0)
 <div align="center">
     <img src="images/UserManual_Make_Patches.png"/>
 </div>
@@ -40,7 +40,7 @@ As red arrow shows, user click on *Retrain Dl From base* to train a new model.
 As blue arrow points, the prediction result is *red*, indicating that prediction layer is not available since there is 
 no model available.
 
-see [Navigation Bar](http://hawking.case.edu:3030/deeplearning/quick_annotator/blob/master/wiki.md#-navigation-bar)
+see [Navigation Bar](https://github.com/Rexmiao/QA-documentation/wiki/Annotation-Page#navigation-bar)
 
 <div align="center">
     <img src="images/UserManual_Ready_To_Train.png"/>
