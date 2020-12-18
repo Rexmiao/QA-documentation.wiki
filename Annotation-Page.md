@@ -1,5 +1,4 @@
-
-### Annotation Page
+### Annotation Page UI
 User makes annotation in this page. To aid in this process, a number of common image annotation tools are provided, such as 
 brushes and erasers of various sizes, along with polygon style annotation tools and region filling tools. Deep learning model 
 can be trained after certain amount of training and testing samples are added to the dataset. 
