@@ -4,7 +4,8 @@ The user guide mainly explains buttons and functions in QA.
 ### Image List Page
 After dividing WSIs into smaller image tiles, the user uploads them into QA  in *Image List Page*.
 
-![Image List Page UI](http://hawking.case.edu:3030/deeplearning/quick_annotator/raw/master/Images/Image_List_Page_UI.png)
+![Image_List_Page_UI](https://user-images.githubusercontent.com/35504986/102577871-e1260680-40c6-11eb-837b-00241de07e2b.png)
+
 
 The user follows instructions in order shown on the *Image List Page*
 #### Make Patches 
