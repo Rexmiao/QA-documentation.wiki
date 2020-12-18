@@ -1,6 +1,8 @@
 # Quick Annotator Wiki
 QA's Wiki is complete documentation that explains to user how to use this tool and the reasons behind. 
 Here is the catalogue for QA's wiki page:
+
+[Home](https://github.com/Rexmiao/QA-documentation/wiki/Home):
 1. [Quick Annotator Pages](https://github.com/Rexmiao/QA-documentation/wiki/Quick-Annotator-Pages)
 - [Project Page](https://github.com/Rexmiao/QA-documentation/wiki/Project-Page)
 - [Image List Page](https://github.com/Rexmiao/QA-documentation/wiki/Image-List-Page)
