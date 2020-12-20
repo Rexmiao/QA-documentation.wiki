@@ -14,7 +14,7 @@ python QA.py
 ```
 http://localhost:5555
 ```
-The user could change the portnumber in the *config.ini* file.
+The user could change the port number in the *config.ini* file.
 ##### 4. Create a new project, add images to the project
 <div align="center">
     <img src="images/UserManual_CreateProject.gif"/>
@@ -26,17 +26,17 @@ The image shows that the user is waiting when QA trains for the [AutoEncoder](ht
     <img src="images/UserManual_Make_Patches.png"/>
 </div>
 
-##### 6. Go to Embed Page table, hover over a dot, and direct to annotation page to make annotation
-User can also just decide where to annotate by moving selection square in the annotation page.
+##### 6. Go to Embed Page table, hover over a dot, and direct to annotation page to make annotations
+Users can also just decide where to annotate by moving the selection square on the annotation page.
 ##### 7. Make annotation and upload them to training set
 <div align="center">
     <img src="images/UserManual_Embed_Direct.gif"/>
 </div>
 
 ##### 8. Train a classifier, and then check prediction results when the model is ready
-As red arrow shows, user click on *Retrain Dl From base* to train a new model.
+As the red arrow shows, the user clicks on *Retrain Dl From base* to train a new model.
 
-As blue arrow points, the prediction result is *red*, indicating that prediction layer is not available since there is 
+As blue arrow points, the prediction result is *red*, indicating that the prediction layer is not available since there is 
 no model available.
 
 see [Navigation Bar](https://github.com/Rexmiao/QA-documentation/wiki/Annotation-Page#navigation-bar)
@@ -52,5 +52,5 @@ see [Navigation Bar](https://github.com/Rexmiao/QA-documentation/wiki/Annotation
 
 #### 10. Repeat 6-9.
 
-#### 11. Download DL model, output or annotation files by clicking Download in the top menu bar.
+#### 11. Download DL model, output, or annotation files by clicking Download in the top menu bar.
 
