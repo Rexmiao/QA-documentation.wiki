@@ -7,7 +7,7 @@ updates as the model trains.
 ![Embedding Page UI](images/Embedding_UI.png)
 
 When hovering over a dot, a preview of the patch is shown and subsequently clicking 
-on the dot takes the user to the annotation page centered around that patch.
+on the dot takes the user to the [annotation page](https://github.com/Rexmiao/QA-documentation/wiki/Annotation-Page) centered around that patch.
 
 ### Information bar
 ---
