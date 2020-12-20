@@ -2,7 +2,7 @@ We collect questions and feedbacks from [Forum](https://github.com/Rexmiao/QA-do
 
 ## How to Install PyTorch?
 ---
-The general guides for installing Pytorch can be summarized as following:
+The general guides for installing Pytorch can be summarized as follows:
 1. Check your NVIDIA GPU Compute Capability @ *https://developer.nvidia.com/cuda-gpus* 
 2. Download CUDA Toolkit @ *https://developer.nvidia.com/cuda-downloads* 
 3. Install PyTorch command can be found @ *https://pytorch.org/get-started/locally/* 
@@ -15,9 +15,9 @@ The general guides for installing Pytorch can be summarized as following:
 - The *get_latest_model_id function* will pull this information from the database.
 ## How to install OpenSlide?
 ---
-Before uploading to QA, users need to divide WSI into smaller images tiles. QA provides a script *cli\extract_tiles_from_wsi_openslide.py*, which
-import *OpenSlide*. Please find and install *OpenSlide* @ *https://openslide.org/download/*
-## What kind of efficiency growth should a user expect when using quick annotator?
+Before uploading to QA, users need to divide WSI into smaller image tiles. QA provides a script *cli\extract_tiles_from_wsi_openslide.py*, which
+imports *OpenSlide*. Please find and install *OpenSlide* @ *https://openslide.org/download/*
+## What kind of efficiency growth should a user expect when using the quick annotator?
 ---
 The efficiency improvements of QA differs from the histologic structures that use employs. 
 In a recent paper, we presented an efficiency plot for pancreatic cell nuclei, colon tubules, breast cancer epithelium, which 
@@ -27,10 +27,5 @@ corresponds to small, medium, and large scales tissues.
     <img src="images/FAQ_efficiency_plot.png"  /> 
        <br>
     <em>Efficiency metric over time demonstrating the improvement in speed afforded by QA in annotating (A) nuclei, 
-(B) tubules, and (C) epithelium. The x-axis is the human annotation time in minutes and the y-axis is the 
-annotation speed in terms of annotated histologic structures per minute. The trend of performance improvements 
-varies per use case with (a) the nuclei showing a consistent improvement in time, (b) the tubule performance 
-plateauing after annotating a few structures, and (c) the epithelium requiring a number of additional iterations 
-before reaching its plateau. These plateaus indicate the DL model is sufficiently trained to produce suggestions 
-agreeable to the user.</em> 
+(B) tubules, and (C) epithelium. The x-axis is the human annotation time in minutes and the y-axis is the annotation speed in terms of annotated histologic structures per minute. The trend of performance improvements varies per use case with (a) the nuclei showing a consistent improvement in time, (b) the tubule performance plateauing after annotating a few structures, and (c) the epithelium requiring a number of additional iterations before reaching its plateau. These plateaus indicate the DL model is sufficiently trained to produce suggestions agreeable to the user.</em> 
 </div>
