@@ -15,7 +15,7 @@ These hyper-parameters can be set in the *config.ini* file
 - [frontend]
 - [superpixel]
 ---
-When annotating different primitives, user need to focus on hyper-parameters, *edgeweight*, *approxcellsize*, and *compactness*.
+When annotating different primitives, the user needs to focus on hyper-parameters, *edgeweight*, *approxcellsize*, and *compactness*.
 - *edgeweight*: The *edgeweight* is hyper-parameter in *[train_tl]*. Setting a higher *edgeweight* encourages the DL model to focus the loss function on 
 incorrectly classified boundary pixels; increasing this weight is beneficial when clear boundaries are hard to distinguish. 
 - *approxcellsize*: The *approxcellsize* is hyper-parameter in *[superpixel]*. This is set to the approximate width 
