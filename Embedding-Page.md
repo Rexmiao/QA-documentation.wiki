@@ -1,15 +1,16 @@
-### Embedding Page
----
 The embedding page is a 2D representation of all patches in the system, where 
 patches perceived to be similar by the model are plotted closely together, and 
 updates as the model trains.
 
+### Embedding Page UI
+---
 ![Embedding Page UI](images/Embedding_UI.png)
 
 When hovering over a dot, a preview of the patch is shown, and subsequently clicking 
 on the dot takes the user to the annotation page centered around that patch.
 
-#### Information bar
+### Information bar
+---
 The Information bar contains meta data information for the embedding page.
 
 ![Embedding Page UI Information Bar](images/Embedding_UI_Information_Bar.png)

@@ -1,0 +1,1 @@
+*Forum* is a place where users could discuss their QA experience, ask questions, and leave us feedback.

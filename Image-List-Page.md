@@ -1,4 +1,3 @@
-### Image List Page
 In *Image List Page*, user could view the thumb nail images in the projects together with meta information. 
 After dividing WSIs into smaller image tiles, the user uploads them into QA  in *Image List Page*.
 
