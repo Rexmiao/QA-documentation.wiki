@@ -14,4 +14,4 @@ Here is the catalogue for QA's wiki page:
 - [User Manual](https://github.com/Rexmiao/QA-documentation/wiki/User-Manual)
 - [Best Practice](https://github.com/Rexmiao/QA-documentation/wiki/Best-Practice)
 3. [Frequently Asked Questions](https://github.com/Rexmiao/QA-documentation/wiki/Frequently-Asked-Questions)
-4. [Forum](https://github.com/Rexmiao/QA-documentation/wiki/Forum)
+
