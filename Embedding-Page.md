@@ -12,7 +12,7 @@ The Information bar contains metadata information for the embedding page.
 
 ![Embedding Page UI Information Bar](images/Embedding_UI_Information_Bar.png)
 
-The user could adjust the numbers of patches (*Patch Number*) plotted on the embedding table by *Embed Slider*. The user would like to select *all*(rightmost) on the slider when there are less than 30 images in the project. More images in the project come with potentially overwhelming numbers of image patches embedded for some users at the project level. In this case, the user would like to use the *Embed Slider* to adjust the number of patches in the embedding plot. Here is a demo for using *Embed Slide*.
+The user could adjust the numbers of patches (*Patch Number*) plotted on the embedding table by *Embed Slider*. The user would like to slide the *Embed Slider* rightmost (*select all*) when there are less than 30 images in the project. More images in the project come with potentially overwhelming numbers of image patches embedded for some users at the project level. In this case, the user would like to use the *Embed Slider* to adjust the number of patches in the embedding plot. Here is a demo for using *Embed Slide*.
 
 <div align="center">
     <img src="images/Adjust_Embed_Slider.gif"/>
