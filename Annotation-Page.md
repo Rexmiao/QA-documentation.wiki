@@ -18,13 +18,14 @@ the annotation dataset on the last previous model, which can be used when the pr
 
 - *Download*: the user can export *Trained DL*, *DL Result Image*, and *Human Annotation Image*. *Train DL* is the download link for the latest trained model
 (path file). *DL Result Image* is to download the binary prediction mask on the image, where white areas represent regions of interest. *Human Annotation Image* is to download the annotation mask of the current image.
-- *Previous image*, *Next image*: a user could go o the previous/next image in the image list without exiting the page.
-##### layer switches:
+- *Previous image*, *Next image*: a user could go to the previous/next image in the image list without exiting the page.
+##### layer switches <a name="layer_switches"></a>:
 Users can use these layer switches to decide what to look at on the annotation page. All switches have related short cut keys.
-- *Image Information (I)*: the switch for the information box with short cut key *I*
-- *Annotation (Q)*: the switch for *annotation layer* with short cut key *Q*; see gif demo
-- *Prediction (W)*: the switch for *prediction layer* with short cut key *W*; see gif demo
-Note: When hiding the *annotation layer*, the user can not make annotations. It is beneficial to switch layers frequently to check the boundary annotation when making manual annotation or revising predictions.
+- *Image Information (I)*: the switch for the information box with short cut key *I*.
+- *Annotation (Q)*: the switch for *annotation layer* with short cut key *Q*; see gif demo.
+- *Prediction (W)*: the switch for *prediction layer* with short cut key *W*; see gif demo.
+
+Note: When hiding the *annotation layer* from the [*layer switches*](#layer_switches), the user can not make annotations in [*Annotation Window*](#Annotation_Window). It is beneficial to switch layers frequently to check the boundary annotation when making manual annotation or revising predictions.
 
 ![Annotation Page Layer Switch](images/Annotation_Page_LayerSwitch.gif)
 
