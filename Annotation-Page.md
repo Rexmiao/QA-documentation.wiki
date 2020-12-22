@@ -1,9 +1,7 @@
 ### Annotation Page UI
-*Annotation Page UI* mainly consists of [Navigation Bar](#Navigation_Bar) (red rectangle), [Notification Window](https://github.com/Rexmiao/QA-documentation/wiki/Image-List-Page#notification-window), [Information Window](#Information_Window) (blue rectangle), [Annotation Winodw](#Annotation_Window) (green rectangle), and the image tile. 
+*Annotation Page UI* mainly consists of [Navigation Bar](#Navigation_Bar) (red rectangle), [Notification Window](https://github.com/Rexmiao/QA-documentation/wiki/Image-List-Page#notification-window), [Information Window](#Information_Window) (blue rectangle), [Annotation Window](#Annotation_Window) (green rectangle), and the Image tile. 
 
-The user makes annotations on this page. Several common image annotation tools aid in this process, such as brushes and erasers of various sizes, along with polygon style annotation tools and region filling tools. A deep learning model 
-can be trained after a certain amount of training and testing samples are added to the dataset. 
-The webpage will update to show the deep learning output. User switches layers to view or hide the annotation/prediction result.
+The user makes annotations on this page. Several common image annotation tools aid in this process, such as brushes and erasers of various sizes, along with polygon style annotation tools and region filling tools. A deep learning model can be trained after a certain amount of training and testing samples are added to the dataset. The *Annotation Page* will update to show the deep learning output. User switches layers to view or hide the annotation/prediction result.
 We are presenting a brief introduction to each function.
 ![Annotation Page UI](images/Annotation_Page_UI.png)
 
@@ -14,9 +12,11 @@ The *Navigation Bar* consists of function buttons, layer switches, and status in
 ![Annotation Page Navigation Bar](images/Annotation_Page_Navigation_Bar.png)
 
 ##### function buttons:
-- *Retrain DL*: after the user uploads some annotation to the dataset (at least on the train set and one testing set), the user could use the annotation
-data to train a classifier. When the training process is finished, a u-net model can be applied to make suggestions that can be accepted or modified. There are two options for *Retrain DL*: *From base* is to apply the annotation dataset on the autoencoder (model 0); *From the last* is to apply
+- *Retrain DL*: after the user uploads some annotations to the dataset (at least on the train set and one testing set), the user could use the annotation data to train a classifier. User can make annotations and upload annotation data in [*Annotation Window*](#Annotation_Window). When the training process is finished, a u-net model can be applied to make suggestions that can be accepted or modified. 
+
+There are two options for *Retrain DL*: *From base* is to apply the annotation dataset on the autoencoder (model 0); *From the last* is to apply
 the annotation dataset on the last previous model, which can be used when the previous model gives satisfied prediction already.
+
 - *Download*: the user can export *Trained DL*, *DL Result Image*, and *Human Annotation Image*. *Train DL* is the download link for the latest trained model
 (path file). *DL Result Image* is to download the binary prediction mask on the image, where white areas represent regions of interest. *Human Annotation Image* is to download the annotation mask of the current image.
 - *Previous image*, *Next image*: a user could go o the previous/next image in the image list without exiting the page.
