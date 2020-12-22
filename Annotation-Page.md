@@ -32,7 +32,7 @@ The "traffic light" status indicators reveal how the program runs in the backend
 *green*, *yellow*, and *red* colors, which representing *Done*, *Running*, and *Not available*. QA could communicate with users through these traffic lights.
 - *Model*: indicates whether the classifier is ready or not. when the user presses the *Retrain DL*, the *Model* light turns from *green* to *yellow*. If an error happens in the backend
 when training the model, it will turn "red", so that the user would know that there is an error happening in the backend.
-- *Superpixel*: indicates whether the superpixel segmentation is ready in the backend.
+- *Superpixel*: indicates whether the superpixel segmentation is ready in the backend.[superpixel](#Superpixels)
 - *Prediction*: indicates whether there is a prediction layer ready for the user to modify. When a new *Model* is ready (turning to green), the *prediction* will
 turn to *yellow*, generating the prediction layer suggested by the new model. A few seconds later, the *Prediction* turns *green*, indicating that the annotation suggestion of the new model is ready to use.
 
@@ -64,7 +64,7 @@ the key which helps users annotate.
 
 ![Annotation Page Annotation_Window_Freehand](images/Annotation_Page_Annotation_Window_Freehand.gif)
 
-- *Superpixels* (S): A superpixel is defined as a group of adjacent pixels sharing similar characteristics in terms of chromatic, 
+- *Superpixels* (S)<a name="Superpixels"></a>: A superpixel is defined as a group of adjacent pixels sharing similar characteristics in terms of chromatic, 
 texture, or deep learned feature values. QA provides *Superpixels* mode, which enabled one-click selection for a subset of primitives, 
 notably improving annotation efficiency.
 
