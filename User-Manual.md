@@ -50,19 +50,18 @@ The image below shows, make patches successfully completed, and the next step is
 </div>
 
 ##### 6. Go to *Embedding Page*, hover over a dot, and direct to annotation page to make annotations
-In the *Embedding Page*, the user 
+Users can also decide where to annotate by moving the selection square on the *Annotation Page*.
 ##### 7. Make annotation and upload them to training set
 <div align="center">
     <img src="images/UserManual_Embed_Direct.gif"/>
-    <em> Demo for step 6 and step 7</em>
 
+    <em> Demo for step 6 and step 7</em>
 </div>
 
 ##### 8. Train a classifier, and then check prediction results when the model is ready
 Like the red arrow shows, the user clicks on *Retrain Dl From base* to train a new model.
 
-As blue arrow points, the prediction result is *red*, indicating that the prediction layer is not available since there is 
-no model available.
+As the blue arrow points, the prediction result is *red*, indicating that the prediction layer is not available since there is no model available.
 
 see [Navigation Bar](https://github.com/Rexmiao/QA-documentation/wiki/Annotation-Page#navigation-bar-)
 
@@ -71,6 +70,7 @@ see [Navigation Bar](https://github.com/Rexmiao/QA-documentation/wiki/Annotation
 </div>
 
 #### 9. Select a patch from the image, import the deep learning output, and modify based on that.
+See more details [here](https://github.com/Rexmiao/QA-documentation/wiki/Annotation-Page#annotation-window-).
 <div align="center">
     <img src="images/UserManual_Review_Revise_Accept.gif"/>
 </div>
