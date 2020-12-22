@@ -94,3 +94,7 @@ the user could annotate pixels with different labels. The user annotates regions
 easily *Redo*, or *Undo* any annotations if annotating some unintended areas. Also, the user can remove all annotations in the annotation window by the *Reset* button.
  
 ![Annotation Page Annotation_Window_Redo_Undo](images/Annotation_Page_Annotation_Window_Redo_Undo.gif)
+
+We
+
+![Annotation Window_Unknown](images/Annotation_Window_Unknown.png)
