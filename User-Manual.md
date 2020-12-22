@@ -22,7 +22,7 @@ The user could change the port number in the *config.ini* file.
 
 ##### 5. Follow instruction on the page: Make Patches, (Re)train Model 0, Embed Patches, View Embedding
 
-The image below shows, make patches successfully completed, and the next step is *(Re)train Model* which trains for [AutoEncoder](https://github.com/Rexmiao/QA-documentation/wiki/Image-List-Page#retrain-model-0).
+The image below shows, make patches successfully completed, and the next step is *(Re)train Model* which trains for [AutoEncoder](https://github.com/Rexmiao/QA-documentation/wiki/Image-List-Page#retrain-model-0-).
 
 <div align="center">
     <img src="images/UserManual_Make_Patches.png"/>
