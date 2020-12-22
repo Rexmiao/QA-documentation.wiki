@@ -1,5 +1,5 @@
 ### Annotation Page UI
-*Annotation Page UI* mainly consists of [Navigation Bar](#Navigation_Bar)(red rectangle), [Notification Window](https://github.com/Rexmiao/QA-documentation/wiki/Image-List-Page#notification-window), [Information Window](#Information_Window)(blue rectangle), [Annotation Winodw](#Annotation_Window)(green rectangle), and the image tile. 
+*Annotation Page UI* mainly consists of [Navigation Bar](#Navigation_Bar) (red rectangle), [Notification Window](https://github.com/Rexmiao/QA-documentation/wiki/Image-List-Page#notification-window), [Information Window](#Information_Window) (blue rectangle), [Annotation Winodw](#Annotation_Window) (green rectangle), and the image tile. 
 
 The user makes annotations on this page. Several common image annotation tools aid in this process, such as brushes and erasers of various sizes, along with polygon style annotation tools and region filling tools. A deep learning model 
 can be trained after a certain amount of training and testing samples are added to the dataset. 
