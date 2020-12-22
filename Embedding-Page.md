@@ -4,7 +4,7 @@ The embedding page is a 2D representation of all patches in the system, where pa
 ---
 ![Embedding Page UI](images/Embedding_UI.png)
 
-In the embedding plot, there are (*Patch Number* could be viewed in the information bar)circle dots that represent 256 x 256 image patches each. Circle dots of different colors indicate that these dots belong to different image tiles. When hovering over a dot, a preview of the patch is shown and subsequently clicking on the dot takes the user to the [annotation page](https://github.com/Rexmiao/QA-documentation/wiki/Annotation-Page) centered around that patch. This practice helps the user to train a robust classifier in a more efficient approach. See more details about [Best Practice](https://github.com/Rexmiao/QA-documentation/wiki/Best-Practice) to use QA more robustly and efficiently.
+In the embedding plot, every 256x256 patch is represented in form of a circle dot, different colors indicating groups of patches of different image tiles. When hovering over a dot, a preview of the patch is shown and subsequently clicking on the dot takes the user to the [annotation page](https://github.com/Rexmiao/QA-documentation/wiki/Annotation-Page) centered around that patch. This practice helps the user to train a robust classifier in a more efficient approach. See more details about [Best Practice](https://github.com/Rexmiao/QA-documentation/wiki/Best-Practice) to use QA more robustly and efficiently.
 
 ### Information bar
 ---
