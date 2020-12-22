@@ -2,8 +2,28 @@ Quick Annotator (QA) currently does not support reading whole slides images (WSI
 
 Open *cli* folder and use *extract_tiles_from_wsi_openslide.py* to divide WSI into smaller tiles
 ```
- cd quick_annotator\cli
- python extract_tiles_from_wsi_openslide.py 
+E:\Study\Research\QA\GithubQA\QuickAnnotator\cli>python extract_tiles_from_wsi_openslide.py --help
+usage: extract_tiles_from_wsi_openslide.py [-h] [-p PATCHSIZE]
+                                           [-l OPENSLIDELEVEL] [-o OUTDIR]
+                                           [-b]
+                                           [input_pattern [input_pattern ...]]
+
+Convert image and mask into non-overlapping patches
+
+positional arguments:
+  input_pattern         Input filename pattern (try: *.png), or txt file
+                        containing list of files
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -p PATCHSIZE, --patchsize PATCHSIZE
+                        Patchsize, default 256
+  -l OPENSLIDELEVEL, --openslidelevel OPENSLIDELEVEL
+                        openslide level to use
+  -o OUTDIR, --outdir OUTDIR
+                        Target output directory
+  -b, --bgremoved       Don't save patches which are considered background,
+                        useful for TMAs
 ```
 
 In *Image List Page*, the user could view the thumbnail images in the projects together with meta information. 
