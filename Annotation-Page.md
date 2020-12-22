@@ -13,7 +13,6 @@ The *Navigation Bar* consists of function buttons, layer switches, and status in
 
 ##### function buttons:
 - *Retrain DL*: after the user uploads some annotations to the dataset (at least on the train set and one testing set), the user could use the annotation data to train a classifier. User can make annotations and upload annotation data in [*Annotation Window*](#Annotation_Window). When the training process is finished, a u-net model can be applied to make suggestions that can be accepted or modified. 
-
 There are two options for *Retrain DL*: *From base* is to apply the annotation dataset on the autoencoder (model 0); *From the last* is to apply
 the annotation dataset on the last previous model, which can be used when the previous model gives satisfied prediction already.
 
