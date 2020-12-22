@@ -12,7 +12,7 @@ The *Navigation Bar* consists of function buttons, layer switches, and status in
 ![Annotation Page Navigation Bar](images/Annotation_Page_Navigation_Bar.png)
 
 ##### function buttons:
-- *Retrain DL*: after the user uploads some annotations to the dataset (at least on the train set and one testing set), the user could use the annotation data to train a classifier. Users can make annotations and upload annotation data in [*Annotation Window*](#Annotation_Window)(more details about making annotation). When the training process is finished, a u-net model can be applied to make suggestions that can be accepted or modified. 
+<a name="Retrain_DL"></a> - *Retrain DL*: after the user uploads some annotations to the dataset (at least on the train set and one testing set), the user could use the annotation data to train a classifier. Users can make annotations and upload annotation data in [*Annotation Window*](#Annotation_Window)(more details about making annotation). When the training process is finished, a u-net model can be applied to make suggestions that can be accepted or modified. 
 There are two options for *Retrain DL*: *From base* is to apply the annotation dataset on the autoencoder (model 0); *From the last* is to apply
 the annotation dataset on the last previous model, which can be used when the previous model gives satisfied prediction already.
 
@@ -77,9 +77,8 @@ In our demo, the *Superpixel boundaries* can be toggled by *right-click*.
 
 ![Annotation Page Annotation_Window_Eraser](images/Annotation_Page_Annotation_Window_Eraser.gif)
 
-- <a name="import_annotations"></a> *Import DL result into annotator* (G): When the user has trained a DL classifier to generate annotation suggestions white overlay, 
-the user may then *import* the classifier’s suggestions into the annotation window and edit.
-- *Upload complete annotation* (H): The user can *upload* the annotated patches into *training* or *testing* dataset.
+- <a name="import_annotations"></a> *Import DL result into annotator* (G): When the user has trained a DL classifier to generate suggestions for annotations (white overlay), the user may then *import* the classifier’s suggestions into the annotation window and edit.
+- *Upload complete annotation* (H): The user can *upload* the annotated patches into *training* or *testing* dataset. These datasets will be used for training deep learning (DL) classifiers. See more about *Retrain DL* [here](#Retrain_DL)
 
 ![Annotation Page Annotation_Window_Import](images/Annotation_Page_Annotation_Window_Import.gif)
 
