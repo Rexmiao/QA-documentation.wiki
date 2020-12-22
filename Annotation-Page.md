@@ -1,12 +1,13 @@
 ### Annotation Page UI
 *Annotation Page UI* mainly consists of [Navigation Bar](#Navigation_Bar)(red rectangle), [Notification Window](https://github.com/Rexmiao/QA-documentation/wiki/Image-List-Page#notification-window), [Information Window](#Information_Window)(blue rectangle), [Annotation Winodw](#Annotation_Window)(green rectangle), and the image tile. 
-The user makes annotations on this page. To aid in this process, a number of common image annotation tools are provided, such as brushes and erasers of various sizes, along with polygon style annotation tools and region filling tools. A deep learning model 
+
+The user makes annotations on this page. Several common image annotation tools aid in this process, such as brushes and erasers of various sizes, along with polygon style annotation tools and region filling tools. A deep learning model 
 can be trained after a certain amount of training and testing samples are added to the dataset. 
 The webpage will update to show the deep learning output. User switches layers to view or hide the annotation/prediction result.
 We are presenting a brief introduction to each function.
 ![Annotation Page UI](images/Annotation_Page_UI.png)
 
-#### Navigation Bar
+#### Navigation Bar <a name="Navigation_Bar"></a>
 ---
 The *Navigation Bar* consists of function buttons, layer switches, and status indicators. 
 
@@ -14,46 +15,46 @@ The *Navigation Bar* consists of function buttons, layer switches, and status in
 
 ##### function buttons:
 - *Retrain DL*: after the user uploads some annotation to the dataset (at least on the train set and one testing set), the user could use the annotation
-data to train a classifier. When the training process is finished, a u-net model can be applied to make suggestions that can be accepted or modified. There are two options for *Retrain DL*: *From base* is to apply the annotation dataset on the autoencoder (model 0); *From last* is to apply
+data to train a classifier. When the training process is finished, a u-net model can be applied to make suggestions that can be accepted or modified. There are two options for *Retrain DL*: *From base* is to apply the annotation dataset on the autoencoder (model 0); *From the last* is to apply
 the annotation dataset on the last previous model, which can be used when the previous model gives satisfied prediction already.
 - *Download*: the user can export *Trained DL*, *DL Result Image*, and *Human Annotation Image*. *Train DL* is the download link for the latest trained model
 (path file). *DL Result Image* is to download the binary prediction mask on the image, where white areas represent regions of interest. *Human Annotation Image* is to download the annotation mask of the current image.
-- *Previous image*, *Next image*: a user could direct to the previous/next image in the image list without exiting the page.
+- *Previous image*, *Next image*: a user could go o the previous/next image in the image list without exiting the page.
 ##### layer switches:
 Users can use these layer switches to decide what to look at on the annotation page. All switches have related short cut keys.
 - *Image Information (I)*: the switch for the information box with short cut key *I*
 - *Annotation (Q)*: the switch for *annotation layer* with short cut key *Q*; see gif demo
 - *Prediction (W)*: the switch for *prediction layer* with short cut key *W*; see gif demo
-Note: When hiding the *annotation layer*, the user can not make annotations. It is very helpful to switch layers frequently to check the boundary annotation when making manual annotation or revising predictions.
+Note: When hiding the *annotation layer*, the user can not make annotations. It is beneficial to switch layers frequently to check the boundary annotation when making manual annotation or revising predictions.
 
 ![Annotation Page Layer Switch](images/Annotation_Page_LayerSwitch.gif)
 
 ##### status indicators:
 The "traffic light" status indicators reveal how the program runs in the backend to some extent. The status indicators have 
-*green*, *yellow*, and *red* colors, which representing *Done*, *Running*, and *Not available*. QA could communicate with users through these traffic lights.
-- *Model*: indicates whether the classifier is ready or not. when the user presses the *Retrain DL*, the *Model* light turns from *green* to *yellow*. If an error happens in the backend
-when training the model, it will turn "red", so that the user would know that there is an error happening in the backend.
+*green*, *yellow*, and *red* colors representing *Done*, *Running*, and *Not available*. QA could communicate with users through these traffic lights.
+- *Model*: indicates whether the classifier is ready or not. When the user presses the *Retrain DL*, the *Model* light turns from *green* to *yellow*. If an error happens in the backend
+when training the model, it will turn "red" to know that there is an error happening in the backend.
 - *Superpixel*: indicates whether the superpixel segmentation is ready in the backend.[superpixel](#Superpixels)
 - *Prediction*: indicates whether there is a prediction layer ready for the user to modify. When a new *Model* is ready (turning to green), the *prediction* will
-turn to *yellow*, generating the prediction layer suggested by the new model. A few seconds later, the *Prediction* turns *green*, indicating that the annotation suggestion of the new model is ready to use.
+turn to *yellow*, generating the prediction layer suggested by the new model. A few seconds later, the *Prediction* turns *green*, indicating that the new model's annotation suggestion is ready to use.
 
-#### Information Window
+#### Information Window <a name="Information_Window"></a>
 ---
 The *Information Window* contains metadata information for the image tile. 
 
 ![Annotation Page Information_Window](images/Annotation_Page_Information_Window.png)
 
-It shows *project name*, *Image name*, and *Image size*. Besides, *crop size* can adjust the size of the selection rectangle and
+It shows *project name*, *Image name*, and *Image size*. Besides, *crop size* can adjust the size of the selection rectangle, and
 the *Zoom factor* can zoom in/out the annotation page. The user can view the image annotation percentage as well.
 
 ![Annotation Page Information_Window_gif](images/Annotation_Page_Information_Window.gif)
 
 The user can show/hide the *information Window* in the *status indicators* bar
-#### Annotation Window
+#### Annotation Window <a name="Annotation_Window"></a>
 ---
 *Annotation Window* is where the user makes annotation by adaptively utilizing various annotation tools provided by QA.
-First, the user selects a square region which is then loaded into the high magnification *Annotation Window*. 
-Then, the user annotates positive regions in turquoise and non-target areas in fuchsia using common image markup tools.
+First, the user selects a square region loaded into the high magnification *Annotation Window*. 
+The user then annotates positive regions in turquoise and non-target areas in fuchsia using common image markup tools.
 After annotating at least 3 patches, the user can train a DL classifier to generate annotation suggestions in the white overlay. 
 The user may then import the classifier’s suggestions into the annotation window and edit, if needed, before accepting.  
 
@@ -89,6 +90,6 @@ the user may then *import* the classifier’s suggestions into the annotation wi
 - *Annotate positive region* (Z), *Annotate negative region* (X), and *Annotate Unknown region* (C): Under these modes, 
 the user could annotate pixels with different labels. The user annotates regions of interest as *positive region*, marking non-primitive regions as *negative region*. QA also provides the option of marking an area as an *unknown region* when users could not identify a region.
 - *Undo* (V), *Redo* (B), and *Reset* (N): QA also keeps track of the user's annotation operations. Therefore, the user could
-easily *Redo* or *Undo* any annotations if annotating some unintended areas. Also, the user can remove all annotations in the annotation window by the *Reset* button.
+easily *Redo*, or *Undo* any annotations if annotating some unintended areas. Also, the user can remove all annotations in the annotation window by the *Reset* button.
  
 ![Annotation Page Annotation_Window_Redo_Undo](images/Annotation_Page_Annotation_Window_Redo_Undo.gif)
