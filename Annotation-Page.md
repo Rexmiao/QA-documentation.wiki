@@ -25,7 +25,7 @@ Users can use these layer switches to decide what to look at on the annotation p
 - *Annotation (Q)*: the switch for *annotation layer* with short cut key *Q*; see gif demo.
 - *Prediction (W)*: the switch for *prediction layer* with short cut key *W*; see gif demo.
 
-Note: When hiding the *annotation layer* from the [*layer switches*](#layer_switches), the user can not make annotations in [*Annotation Window*](#Annotation_Window). It is beneficial to switch layers frequently to check the boundary annotation when making manual annotation or revising predictions.
+Note: When hiding the *annotation layer* from the [*layer switches*](#layer_switches), the user can not make annotations in [*Annotation Window*](#Annotation_Window). When making manual annotation or revising the prediction, the user can use [*layer switches*](#layer_switches) frequently to compare the difference between prediction/annotation results with the original images.
 
 ![Annotation Page Layer Switch](images/Annotation_Page_LayerSwitch.gif)
 
