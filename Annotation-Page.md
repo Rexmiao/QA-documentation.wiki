@@ -95,6 +95,6 @@ easily *Redo*, or *Undo* any annotations if annotating some unintended areas. Al
  
 ![Annotation Page Annotation_Window_Redo_Undo](images/Annotation_Page_Annotation_Window_Redo_Undo.gif)
 
-We
+Note: Quick Annotator provide *Annotate Unknown region* for some uncertain regions. The user could have difficulty deciding the labeling during annotation due to images' quality, users' experience, etc. For an example of nuclei annotations, it may be difficult for a user to decide whether the object in the red circle is a nucleus or not. Thus, the user could annotate this object into *unknown* to optimize the classifier performance.
 
 ![Annotation Window_Unknown](images/Annotation_Window_Unknown.png)
