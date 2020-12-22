@@ -10,3 +10,5 @@ The users could view *Creation date&time*, *number of images*, *model iteration 
 while "N = -1" indicates that an autoencoder has not been initialized. See more about [autoencoder](https://github.com/Rexmiao/QA-documentation/wiki/Image-List-Page#retrain-model-0).
 - Object #: *Object #* indicates the number of annotated objects at the project level. 
 
+Quick Annotator *Project Page* provides a hyperlink to our Laboratory, [CCIPD](https://engineering.case.edu/centers/ccipd/).
+
