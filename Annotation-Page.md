@@ -33,7 +33,7 @@ Note: When hiding the *annotation layer*, the user can not make annotations. It 
 The "traffic light" status indicators reveal how the program runs in the backend to some extent. The status indicators have 
 *green*, *yellow*, and *red* colors representing *Done*, *Running*, and *Not available*. QA could communicate with users through these traffic lights.
 - *Model*: indicates whether the classifier is ready or not. When the user presses the *Retrain DL*, the *Model* light turns from *green* to *yellow*. If an error happens in the backend
-when training the model, it will turn "red" to know that there is an error happening in the backend.
+when training the model, it will turn "red" to notify the user.
 - *Superpixel*: indicates whether the superpixel segmentation is ready in the backend.[superpixel](#Superpixels)
 - *Prediction*: indicates whether there is a prediction layer ready for the user to modify. When a new *Model* is ready (turning to green), the *prediction* will
 turn to *yellow*, generating the prediction layer suggested by the new model. A few seconds later, the *Prediction* turns *green*, indicating that the new model's annotation suggestion is ready to use.
@@ -49,7 +49,7 @@ the *Zoom factor* can zoom in/out the annotation page. The user can view the ima
 
 ![Annotation Page Information_Window_gif](images/Annotation_Page_Information_Window.gif)
 
-The user can show/hide the *information Window* in the *status indicators* bar
+The user can show/hide the *information Window* in the *status indicators* bar.
 #### Annotation Window <a name="Annotation_Window"></a>
 ---
 *Annotation Window* (green rectangle) is where the user makes annotation by adaptively utilizing various annotation tools provided by QA.
@@ -66,9 +66,8 @@ the key which helps users annotate.
 
 ![Annotation Page Annotation_Window_Freehand](images/Annotation_Page_Annotation_Window_Freehand.gif)
 
-- *Superpixels* (S)<a name="Superpixels"></a>: A superpixel is defined as a group of adjacent pixels sharing similar characteristics in terms of chromatic, 
-texture, or deep learned feature values. QA provides *Superpixels* mode, which enabled one-click selection for a subset of primitives, 
-notably improving annotation efficiency.
+- *Superpixels* (S)<a name="Superpixels"></a>: A superpixel is defined as a group of adjacent pixels sharing similar characteristics in terms of chromatic, texture, or deep learned feature values. QA provides *Superpixels* mode, which enabled one-click selection for a subset of primitives, 
+notably improving annotation efficiency. In our demo, the *Superpixel boundaries* can be toggled by *right-click*. 
 
 ![Annotation Page Annotation_Window_Superpixel](images/Annotation_Page_Annotation_Window_Superpixel.gif)
 
