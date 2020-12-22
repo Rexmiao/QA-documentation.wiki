@@ -52,7 +52,7 @@ the *Zoom factor* can zoom in/out the annotation page. The user can view the ima
 The user can show/hide the *information Window* in the *status indicators* bar
 #### Annotation Window <a name="Annotation_Window"></a>
 ---
-*Annotation Window* is where the user makes annotation by adaptively utilizing various annotation tools provided by QA.
+*Annotation Window* (green rectangle) is where the user makes annotation by adaptively utilizing various annotation tools provided by QA.
 First, the user selects a square region loaded into the high magnification *Annotation Window*. 
 The user then annotates positive regions in turquoise and non-target areas in fuchsia using common image markup tools.
 After annotating at least 3 patches, the user can train a DL classifier to generate annotation suggestions in the white overlay. 
