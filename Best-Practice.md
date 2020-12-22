@@ -4,7 +4,7 @@ In QA's *Best Practice*, we tell users how to use QA when annotating digital pat
 ## 1. What magnification of images should be uploaded?
 Theoretically, users could upload the image slides of any magnification. However, we recommend dividing the WSIs of different primitives into different magnifications to get the best segmentation result. 40X is recommended for small scales tissues like cell nuclei, lymphocytes, and glomeruli. 10X is recommended for medium scale tissue like tubules. 10X is recommended for large scale tissues like epithelium and stroma. In general, the larger the tissue scale is, the smaller the magnification is. Improper magnification would confuse the classifier.
 
-Different layers of WSIs have different magnification, depending on the base magnification that the image was scanned at, and the way in which the scanner stores the pyramids. 
+Different layers of WSIs have different magnifications, depending on the base magnification that the image was scanned at, and the way in which the scanner stores the pyramids. 
 
 Please check *OpenSlide Python* documentation for more details @ *https://openslide.org/api/python/#*
 
