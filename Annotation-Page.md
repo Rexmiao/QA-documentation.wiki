@@ -67,7 +67,9 @@ the key which helps users annotate.
 ![Annotation Page Annotation_Window_Freehand](images/Annotation_Page_Annotation_Window_Freehand.gif)
 
 - *Superpixels* (S)<a name="Superpixels"></a>: A superpixel is defined as a group of adjacent pixels sharing similar characteristics in terms of chromatic, texture, or deep learned feature values. QA provides *Superpixels* mode, which enabled one-click selection for a subset of primitives, 
-notably improving annotation efficiency. In our demo, the *Superpixel boundaries* can be toggled by *right-click*. 
+notably improving annotation efficiency. 
+
+In our demo, the *Superpixel boundaries* can be toggled by *right-click*. 
 
 ![Annotation Page Annotation_Window_Superpixel](images/Annotation_Page_Annotation_Window_Superpixel.gif)
 
