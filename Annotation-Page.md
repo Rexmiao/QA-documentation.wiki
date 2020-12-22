@@ -34,7 +34,7 @@ The "traffic light" status indicators reveal how the program runs in the backend
 *green*, *yellow*, and *red* colors representing *Done*, *Running*, and *Not available*. QA could communicate with users through these traffic lights.
 - *Model*: indicates whether the classifier is ready or not. When the user presses the *Retrain DL*, the *Model* light turns from *green* to *yellow*. If an error happens in the backend
 when training the model, it will turn "red" to notify the user.
-- *Superpixel*: indicates whether the superpixel segmentation is ready in the backend.[superpixel](#Superpixels)
+- *Superpixel*: indicates whether the superpixel segmentation is ready in the backend. See details about [superpixel](#Superpixels).
 - *Prediction*: indicates whether there is a prediction layer ready for the user to modify. When a new *Model* is ready (turning to green), the *prediction* will
 turn to *yellow*, generating the prediction layer suggested by the new model. A few seconds later, the *Prediction* turns *green*, indicating that the new model's annotation suggestion is ready to use.
 
