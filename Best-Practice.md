@@ -23,7 +23,10 @@ converges faster.
 QA provided an embedding plot, helping to select patches for annotation dispersed in the model space. Selecting these patches could help
 the classifier performs more robustly.
 
-Another way to choose regions is to select the false positive or negative regions of predictions to annotate.
+Another way to choose regions is to select the false positive or negative regions of predictions to annotate. (E.g., red circles)
+<div align="center">
+    <img src="images/Best_Practice_Negative_Region.png"/>
+</div>
 
 ## 4. How to set numepochs in the training process?
 QA employs u-net modeling. The user could set the numepoch in the *config.ini* file. QA also provides the options for setting *num_epochs_earlystop*, the early stop epoch number, so the model would stop training when reaching early stop criteria. 
