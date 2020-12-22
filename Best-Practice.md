@@ -15,6 +15,8 @@ having many annotations in the data set. That is why we designed our selection r
 - We assume each patch is a size 256 x 256. Annotating 1 patch of 512 x 512 is equivalent to annotating 4 patches of 256 x 256.
 - When the digital slides are of excellent quality, we could change *2* in the 2^(n-1) to a larger integer. In this case, the user would expect the behavior of the classifier 
 converges faster.
+- The future versions of QA will automate this process.
+
 
 
 ## 3. How should the user pick which regions to annotate?
