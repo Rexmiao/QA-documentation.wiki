@@ -4,7 +4,7 @@ The embedding page is a 2D representation of all patches in the system, where pa
 ---
 ![Embedding Page UI](images/Embedding_UI.png)
 
-In the embedding plot, every 256x256 patch is represented in form of a circle dot, different colors indicating groups of patches of different image tiles. When hovering over a dot, a preview of the patch is shown and subsequently clicking on the dot takes the user to the [annotation page](https://github.com/Rexmiao/QA-documentation/wiki/Annotation-Page) centered around that patch. This practice helps the user to train a robust classifier in a more efficient approach. See more details about [Best Practice](https://github.com/Rexmiao/QA-documentation/wiki/Best-Practice) to use QA more robustly and efficiently.
+In the embedding plot, every 256x256 patch is represented in form of a circle dot, different colors indicating groups of patches of different image tiles. When hovering over a dot, a preview of the patch is shown and subsequently clicking on the dot takes the user to the [annotation page](https://github.com/Rexmiao/QA-documentation/wiki/Annotation-Page) centered around that patch. This practice helps the user to train a robust classifier in a more efficient approach. See more details about [Best Practice](https://github.com/Rexmiao/QA-documentation/wiki/Best-Practice) to use Quick Annotator (QA) more robustly and efficiently.
 
 ### Information bar
 ---
@@ -20,6 +20,6 @@ The user could adjust the numbers of patches (*Patch Number*) plotted on the emb
 
 *Latest ID* is the newest model number trained by the user; *Current ID* is the model number that the current embedding plot employs; *Selected ID* is the model number that the user could *Re_embed*. The user can *Re_embed* a new embedding plot as the user is interested in the embedding plot of other *Selected ID*. 
 
-For example, the user usually will *Re_embed* as there is a later classier available. The user is also able to *Select ID* and then *View Embedding*, which is very useful to compare the difference between embedding plots of different models
+For example, the user usually will *Re_embed* as there is a later classier available. The user is also able to *Select ID* and then *View Embedding*, which is very useful to compare the difference between embedding plots of different models.
 
 Note: *Re_embed* does not automatically update the embedding plot, the user needs to click *View Embedding* to update the page. QA does not allow a *Selected ID* larger than *Latest ID*.
