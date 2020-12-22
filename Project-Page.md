@@ -13,4 +13,6 @@ while "N = -1" indicates that an autoencoder has not been initialized. See more 
 Quick Annotator *Project Page* provides a hyperlink to our Laboratory, [CCIPD](https://engineering.case.edu/centers/ccipd/). The users are welcomed to check our latest update.
 
 Here is an animation show how a user create a new project in Quick Annotator.
-![Create_Project](images/Create_Project.gif)
+<div align="center">
+    <img src="images/Create_Project.gif"/>
+</div>
