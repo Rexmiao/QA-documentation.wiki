@@ -2,11 +2,11 @@ In QA's *Best Practice*, we tell users how to use QA when annotating digital pat
 
 ---
 ## 1. What magnification of images should be uploaded?
-Theoretically, users could upload the image slides of any magnification. However, we recommend dividing the WSIs of different primitives into different magnifications to get the best segmentation result. 40X is recommended for small scales tissues like cell nuclei, lymphocytes, and glomeruli. 10X is recommended for medium scale tissue like tubules. 10X is recommended for large scale tissues like epithelium and stroma. 
+Theoretically, users could upload the image slides of any magnification. However, we recommend dividing the WSIs of different primitives into different magnifications to get the best segmentation result. 40X is recommended for small scales tissues like cell nuclei, lymphocytes, and glomeruli. 10X is recommended for medium scale tissue like tubules. 10X is recommended for large scale tissues like epithelium and stroma. In general, the larger the tissue scale is, the smaller the magnification is. Improper magnification would confuse the classifier.
 
-In general, the larger the tissue scale is, the smaller the magnification is. Improper magnification would confuse the classifier.
+Different layers of WSIs have different magnification, depending on the base magnification that the image was scanned at, and the way in which the scanner stores the pyramids. 
 
-Different layers of WSIs have different magnification, depending on the base magnification that the image was scanned at, and the way in which the scanner stores the pyramids. Here is the  *OpenSlide Python* documentation @ *https://openslide.org/api/python/#*.
+Please check *OpenSlide Python* documentation for more details @ *https://openslide.org/api/python/#*
 
 ## 2. When should a user click the train button?
 The classifier needs 2 annotated (1 training patch + 1 testing patch) to start. We recommend annotating 4 patches to start model 1. Then the user could
