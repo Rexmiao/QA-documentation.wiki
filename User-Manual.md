@@ -41,7 +41,7 @@ Like the red arrow shows, the user clicks on *Retrain Dl From base* to train a n
 As blue arrow points, the prediction result is *red*, indicating that the prediction layer is not available since there is 
 no model available.
 
-see [Navigation Bar](https://github.com/Rexmiao/QA-documentation/wiki/Annotation-Page#navigation-bar)
+see [Navigation Bar](https://github.com/Rexmiao/QA-documentation/wiki/Annotation-Page#navigation-bar-)
 
 <div align="center">
     <img src="images/UserManual_Ready_To_Train.png"/>
