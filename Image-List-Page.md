@@ -26,11 +26,10 @@ optional arguments:
                         useful for TMAs
 ```
 
-In *Image List Page*, the user could view the thumbnail images in the projects together with meta information. 
-After dividing WSIs into smaller image tiles, the user uploads them into QA  in *1. Drop files here or click to upload*.
+After dividing WSIs into smaller image tiles, the user uploads them into QA  in *1. Drop files here or click to upload*. In *Image List Page*, the user could view the thumbnail images in the projects together with meta information. 
 
 #### Notification Window: 
-The red boxed rectangle is the *Notification Window* where QA provides notification logs for status updates. QA's other web pages employ this feature as well.
+The red boxed rectangle in the image below is a *Notification Window*. It displays notification messages and status updates. This feature will be on all webpages in QA except *Project Page*.
 
 ![Image_List_Page_UI](images/Image_List_Page_UI.png)
 
