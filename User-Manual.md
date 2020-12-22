@@ -43,17 +43,19 @@ The user could change the port number in the *config.ini* file.
 
 ##### 5. Follow instruction on the page: Make Patches, (Re)train Model 0, Embed Patches, View Embedding
 
-The image below shows, make patches successfully completed, and the next step is *(Re)train Model* which trains for [AutoEncoder](https://github.com/Rexmiao/QA-documentation/wiki/Image-List-Page#retrain-model-0).
+The image below shows, make patches successfully completed, and the next step is *(Re)train Model* which trains for [AutoEncoder](https://github.com/Rexmiao/QA-documentation/wiki/Image-List-Page#retrain-model-0). When the *AutoEncoder* is ready, the user will *Embed Patches* and *View Embedding*, which directs the user to *Embedding Page*.
 
 <div align="center">
     <img src="images/UserManual_Make_Patches.png"/>
 </div>
 
-##### 6. Go to Embed Page table, hover over a dot, and direct to annotation page to make annotations
-Users can also decide where to annotate by moving the selection square on the annotation page.
+##### 6. Go to *Embedding Page*, hover over a dot, and direct to annotation page to make annotations
+In the *Embedding Page*, the user 
 ##### 7. Make annotation and upload them to training set
 <div align="center">
     <img src="images/UserManual_Embed_Direct.gif"/>
+    <em> Demo for step 6 and step 7</em>
+
 </div>
 
 ##### 8. Train a classifier, and then check prediction results when the model is ready
