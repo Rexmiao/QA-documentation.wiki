@@ -22,6 +22,9 @@ However, we received feedbacks that many *Windows* users had difficulty in *Open
 1. Find and install *OpenSlide Python* with proper python version @ *https://pypi.org/project/openslide-python/*
 2. Find and install *OpenSlide Window Binaries* @ *https://openslide.org/download/*
 3. Add *openslide\bin* to *system environment path*. (Many of our testers forget to add *OpenSlide* to *path*, so they could not import *OpenSlide* properly.)
+```
+    Control Panel -> System Properties -> Advanced -> Environment Variables -> System variables -> *Path* 
+```
 
 <div align="center">
     <img src="images/OpenSlide_SystemPath.png"/>
