@@ -1,4 +1,4 @@
-Quick Annotator currently does not support reading whole slides images (WSI) directly, but QA does provide a script that divides WSIs into smaller image tiles:
+Quick Annotator (QA) currently does not support reading whole slides images (WSI) directly, but QA does provide a script that divides WSIs into smaller image tiles:
 
 Open *cli* folder and use *extract_tiles_from_wsi_openslide.py* to divide WSI into smaller tiles
 ```
