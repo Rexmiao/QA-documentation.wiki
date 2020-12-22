@@ -1,10 +1,31 @@
 We provide a step-by-step user manual here. The user needs to install *python3.6* or greater.
 ##### 1. Divide Whole Slide Images into image tiles
-Open *cli* folder and use *extract_tiles_from_wsi_openslide.py* to divide WSI into smaller tiles.
+Open *cli* folder and use *extract_tiles_from_wsi_openslide.py* to divide WSI into smaller tiles. Here is a basic usage tutorial.
 ```
- cd quick_annotator\cli
- python extract_tiles_from_wsi_openslide.py 
+E:\Study\Research\QA\GithubQA\QuickAnnotator\cli>python extract_tiles_from_wsi_openslide.py --help
+usage: extract_tiles_from_wsi_openslide.py [-h] [-p PATCHSIZE]
+                                           [-l OPENSLIDELEVEL] [-o OUTDIR]
+                                           [-b]
+                                           [input_pattern [input_pattern ...]]
+
+Convert image and mask into non-overlapping patches
+
+positional arguments:
+  input_pattern         Input filename pattern (try: *.png), or txt file
+                        containing list of files
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -p PATCHSIZE, --patchsize PATCHSIZE
+                        Patchsize, default 256
+  -l OPENSLIDELEVEL, --openslidelevel OPENSLIDELEVEL
+                        openslide level to use
+  -o OUTDIR, --outdir OUTDIR
+                        Target output directory
+  -b, --bgremoved       Don't save patches which are considered background,
+                        useful for TMAs
 ```
+
 ##### 2. Open terminal, go to QA's directory
 ```
 cd quick_annotator
