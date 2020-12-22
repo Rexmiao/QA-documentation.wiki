@@ -20,6 +20,6 @@ The user could adjust the numbers of patches (*Patch Number*) plotted on the emb
 
 *Latest ID* is the newest model number trained by the user; *Current ID* is the model number that the current embedding plot employs; *Selected ID* is the model number that the user could *Re_embed*. The user can *Re_embed* a new embedding plot as the user is interested in the embedding plot of other *Selected ID*. 
 
-For example, the user usually will *Re_embed* as there is a later classier available. The user is also able to *Select ID* and then *View Embedding*, which is very useful to compare the difference between embedding plots of different models.
+For example, the user usually will *Re_embed* as there is a new DL model available. The user is also able to *Select ID* and then *View Embedding*, which is very useful to compare the difference between embedding plots of different models.
 
 Note: *Re_embed* does not automatically update the embedding plot, the user needs to click *View Embedding* to update the page. QA does not allow a *Selected ID* larger than *Latest ID*.
