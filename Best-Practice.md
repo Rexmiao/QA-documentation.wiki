@@ -9,8 +9,7 @@ In general, the larger the tissue scale is, the smaller the magnification is. Im
 The classifier needs 2 annotated (1 training patch + 1 testing patch) to start. We recommend annotating 4 patches to start model 1. Then the user could
 train the nth model when having 2^(n+1) patches in the dataset.
 We do not recommend training a new model after annotating every single ROI because the model would converge similarly by adding only one more ROI when
-having many annotations in the data set. That is why we designed our selection rectangle in the form of the 
-2^n, which corresponds to the logarithm growth in the requirement of annotation data. 
+having many annotations in the data set. That is why we designed our selection rectangle in the form of the 2^n, which corresponds to the logarithm growth in the requirement of annotation data. 
 
 ### Note: 
 - We assume each patch is a size 256 x 256. Annotating 1 patch of 512 x 512 is equivalent to annotating 4 patches of 256 x 256.
