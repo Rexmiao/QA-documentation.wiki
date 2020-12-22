@@ -14,8 +14,10 @@ The Information bar contains metadata information for the embedding page.
 
 ![Embedding Page UI Information Bar](images/Embedding_UI_Information_Bar.png)
 
-The user could adjust the numbers of patches (*Patch Number*) plotted on the embedding table by *Embed Slider*. The user would like to select *all*(rightmost) on the slider when there are less than 30 images in the project. More images in the project come with potentially overwhelming numbers of image patches embedded for some users at the project level. In this case, the user would like to use the *Embed Slider* to adjust the number of patches in the embedding plot. 
-
+The user could adjust the numbers of patches (*Patch Number*) plotted on the embedding table by *Embed Slider*. The user would like to select *all*(rightmost) on the slider when there are less than 30 images in the project. More images in the project come with potentially overwhelming numbers of image patches embedded for some users at the project level. In this case, the user would like to use the *Embed Slider* to adjust the number of patches in the embedding plot. Here is a demo for using *Embed Slide*.
+<div align="center">
+    <img src="images/Adjust_Embed_Slider.gif"/>
+</div>
 *Latest ID* is the newest model number trained by the user; *Current ID* is the model number that the current
 embedding plot employs. The user can change *Selected ID* to *Re_embed* a new embedding plot as the user is interested in
 looking at the embedding plot of other model numbers. For example, the user usually will *Re_embed* as there is a later classier
