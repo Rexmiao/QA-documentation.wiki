@@ -50,8 +50,9 @@ corresponds to small, medium, and large scales tissues.
 ---
 Quick Annotator is not designed to train a perfect histologic deep learning model. However, QA's essential purposes are to help pathologists and doctors rapidly bootstrap annotations so that they could start post annotation studies (e.g., biomarker analysis). Simultaneously, these annotations could be provided as training data for future studies in the community. It is mostly impossible to train a perfect model with a minimal amount of data in a short period of time.
 
-It is important to note that the user is the final arbiter of an acceptable annotation and always has the ability to manually adjust any pixel they are in disagreement with. We provide a demo of a QA's classifier that gives a *near* perfect suggestion, and the user only needs to make the minimal manual correction before accepting.
+It is important to note that the user is the final arbiter of an acceptable annotation and always has the ability to manually adjust any pixel they are in disagreement with. We provide a demo of a QA's classifier that gives a *near* perfect suggestion, and the user only needs to make the minimal manual correction before accepting. 
 
 <div align="center">
     <img src="images/FAQ_Tubule_Annotation.gif"/>
+<em>A user is annotating colon tubules image slides.</em> 
 </div>
