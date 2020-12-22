@@ -17,9 +17,10 @@ The general guides for installing Pytorch can be summarized as follows:
 ---
 Since Quick Annotator currently does not support WSIs, the users need to divide WSI into smaller image tiles. QA provides a script *cli\extract_tiles_from_wsi_openslide.py*, which imports *OpenSlide*. 
 
-However, we received many feedbacks that our user had difficulty in *OpenSlide*. Therefore, we provide a tutorial for installing and importing *OpenSlide*.
-
-Please find and install *OpenSlide* @ *https://openslide.org/download/*
+However, we received many feedbacks that many *Windows* users had difficulty in *OpenSlide*. Therefore, we provide a detailed tutorial for installing and importing *OpenSlide* in *Windows*.
+1. Find and install *OpenSlide Python* with proper python version @ *https://pypi.org/project/openslide-python/*
+2. Find and install *OpenSlide Window Binaries* @ *https://openslide.org/download/*
+3. Add *openslide\bin* to *system environemnt path*. (Many of our testers forget to add *OpenSlide* to *path*, so they could not import *OpenSlide* properly.)
 ## What kind of efficiency growth should a user expect when using the quick annotator?
 ---
 The efficiency improvements of QA differs from the histologic structures that use employs. 
