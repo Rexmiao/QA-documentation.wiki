@@ -1,7 +1,7 @@
 ### Annotation Page UI
-*Annotation Page UI* mainly consists of [Navigation Bar](#Navigation_Bar) (red rectangle), [Notification Window](https://github.com/Rexmiao/QA-documentation/wiki/Image-List-Page#notification-window), [Information Window](#Information_Window) (blue rectangle), [Annotation Window](#Annotation_Window) (green rectangle), and the Image tile. 
+Quick Annotator (QA) *Annotation Page UI* mainly consists of [Navigation Bar](#Navigation_Bar) (red rectangle), [Notification Window](https://github.com/Rexmiao/QA-documentation/wiki/Image-List-Page#notification-window), [Information Window](#Information_Window) (blue rectangle), [Annotation Window](#Annotation_Window) (green rectangle), and the Image tile. 
 
-The user makes annotations on this page. Several common image annotation tools aid in this process, such as brushes and erasers of various sizes, along with polygon style annotation tools and region filling tools. A deep learning model can be trained after a certain amount of training and testing samples are added to the dataset. The *Annotation Page* will update to show the deep learning output. User switches layers to view or hide the annotation/prediction result.
+The user makes annotations on this page. Several common image annotation tools aid in this process, such as brushes and erasers of various sizes, along with polygon style annotation tools and region filling tools. A deep learning model can be trained after a certain amount of training, and testing samples are added to the dataset. The *Annotation Page* will update to show the deep learning output. User switches layers to view or hide the annotation/prediction result.
 We are presenting a brief introduction to each function.
 ![Annotation Page UI](images/Annotation_Page_UI.png)
 
@@ -30,13 +30,12 @@ Note: When hiding the *annotation layer* from the [*layer switches*](#layer_swit
 ![Annotation Page Layer Switch](images/Annotation_Page_LayerSwitch.gif)
 
 ##### status indicators:
-The "traffic light" status indicators reveal how the program runs in the backend to some extent. The status indicators have 
-*green*, *yellow*, and *red* colors representing *Done*, *Running*, and *Not available*. QA could communicate with users through these traffic lights.
-- *Model*: indicates whether the classifier is ready or not. When the user presses the *Retrain DL*, the *Model* light turns from *green* to *yellow*. If an error happens in the backend
-when training the model, it will turn "red" to notify the user.
-- *Superpixel*: indicates whether the superpixel segmentation is ready in the backend. See details about [superpixel](#Superpixels).
-- *Prediction*: indicates whether there is a prediction layer ready for the user to modify. When a new *Model* is ready (turning to green), the *prediction* will
-turn to *yellow*, generating the prediction layer suggested by the new model. A few seconds later, the *Prediction* turns *green*, indicating that the new model's annotation suggestion is ready to use.
+The "traffic light" status indicators reveal how the program runs in the backend to some extent. The status indicators have *green*, *yellow*, and *red* colors representing *Done*, *Running*, and *Not available*. The *green* light indicates the related feature/function is ready to use; the *yellow* light indicates the related feature/function is in the process of running; the *red* light indicates there is an error happening when running the related feature/function in the backend.
+
+QA could communicate with users through these traffic lights:
+- *Model*: indicates whether the classifier is ready or not. As the user presses the *Retrain DL*, the *Model* light turns from *green* to *yellow*; the classifier is ready to the user, the *Model* light turns from *yellow* to *green*. If an error happens in the backend when training the model, it will turn "red" to notify the user.
+- *Superpixel*: indicates whether the superpixel segmentation is ready in the backend. See details about [superpixel](#Superpixels). When opening a new image, the *Superpixel* light shows *yellow* and will turn *green* when the superpixel feature is ready to use.
+- *Prediction*: indicates whether there is a prediction layer ready for the user to modify. When a new *Model* is ready (turning to green), the *prediction* will turn to *yellow*, generating the prediction layer suggested by the new model. A few seconds later, the *Prediction* turns *green*, indicating that the new model's annotation suggestion is ready to use.
 
 #### Information Window <a name="Information_Window"></a>
 ---
@@ -44,8 +43,7 @@ The *Information Window* contains metadata information for the image tile.
 
 ![Annotation Page Information_Window](images/Annotation_Page_Information_Window.png)
 
-It shows *project name*, *Image name*, and *Image size*. Besides, *crop size* can adjust the size of the selection rectangle, and
-the *Zoom factor* can zoom in/out the annotation page. The user can view the image annotation percentage as well.
+It shows *project name*, *Image name*, and *Image size*. The *crop size* can adjust the size of the selection rectangle, and the *Zoom factor* can zoom in/out the annotation page. The user can view the image annotation percentage as well.
 
 ![Annotation Page Information_Window_gif](images/Annotation_Page_Information_Window.gif)
 
