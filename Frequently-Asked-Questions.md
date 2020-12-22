@@ -13,6 +13,7 @@ The general guides for installing Pytorch can be summarized as follows:
 - A model_id of 0 represents the initial autoencoder.
 - A model_id of >=1 represents the deep learning iteration.
 - The *get_latest_model_id function* will pull this information from the database.
+
 ## How to install OpenSlide?
 ---
 Since Quick Annotator currently does not support WSIs, the users need to divide WSI into smaller image tiles. QA provides a script *cli\extract_tiles_from_wsi_openslide.py*, which imports *OpenSlide*. 
@@ -21,9 +22,11 @@ However, we received feedbacks that many *Windows* users had difficulty in *Open
 1. Find and install *OpenSlide Python* with proper python version @ *https://pypi.org/project/openslide-python/*
 2. Find and install *OpenSlide Window Binaries* @ *https://openslide.org/download/*
 3. Add *openslide\bin* to *system environment path*. (Many of our testers forget to add *OpenSlide* to *path*, so they could not import *OpenSlide* properly.)
+
 <div align="center">
     <img src="images/OpenSlide_SystemPath.png"/>
 </div>
+
 
 ## What kind of efficiency growth should a user expect when using the quick annotator?
 ---
