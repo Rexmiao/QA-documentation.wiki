@@ -1,6 +1,6 @@
-We provide a step-by-step user manual here.
+We provide a step-by-step user manual here. The user needs to install *python3.6* or greater.
 ##### 1. Divide Whole Slide Images into image tiles
-Open *cli* folder and use *extract_tiles_from_wsi_openslide.py* to divide WSI into smaller tiles
+Open *cli* folder and use *extract_tiles_from_wsi_openslide.py* to divide WSI into smaller tiles.
 ```
  cd quick_annotator\cli
  python extract_tiles_from_wsi_openslide.py 
@@ -27,14 +27,14 @@ The image shows that the user is waiting when QA trains for the [AutoEncoder](ht
 </div>
 
 ##### 6. Go to Embed Page table, hover over a dot, and direct to annotation page to make annotations
-Users can also just decide where to annotate by moving the selection square on the annotation page.
+Users can also decide where to annotate by moving the selection square on the annotation page.
 ##### 7. Make annotation and upload them to training set
 <div align="center">
     <img src="images/UserManual_Embed_Direct.gif"/>
 </div>
 
 ##### 8. Train a classifier, and then check prediction results when the model is ready
-As the red arrow shows, the user clicks on *Retrain Dl From base* to train a new model.
+Like the red arrow shows, the user clicks on *Retrain Dl From base* to train a new model.
 
 As blue arrow points, the prediction result is *red*, indicating that the prediction layer is not available since there is 
 no model available.
