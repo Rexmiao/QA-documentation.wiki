@@ -1,4 +1,4 @@
-We collect questions and feedbacks from [Forum](https://github.com/Rexmiao/QA-documentation/wiki/Forum), and sorted them into a FAQ section here:
+We collect feedbacks and sorted them into a FAQ section here:
 
 ## How to Install PyTorch?
 ---
@@ -42,12 +42,12 @@ corresponds to small, medium, and large scales tissues.
     <img src="images/FAQ_efficiency_plot.png"  /> 
        <br>
     <em>Efficiency metric over time demonstrating the improvement in speed afforded by QA in annotating (A) nuclei, 
-(B) tubules, and (C) epithelium. The x-axis is the human annotation time in minutes and the y-axis is the annotation speed in terms of annotated histologic structures per minute. The trend of performance improvements varies per use case with (a) the nuclei showing a consistent improvement in time, (b) the tubule performance plateauing after annotating a few structures, and (c) the epithelium requiring a number of additional iterations before reaching its plateau. These plateaus indicate the DL model is sufficiently trained to produce suggestions agreeable to the user.</em> 
+(B) tubules, and (C) epithelium. The x-axis is the human annotation time in minutes, and the y-axis is the annotation speed in terms of annotated histologic structures per minute. The trend of performance improvements varies per use case, with (a) the nuclei showing a consistent improvement in time, (b) the tubule performance plateauing after annotating a few structures, and (c) the epithelium requiring several additional iterations before reaching its plateau. These plateaus indicate the DL model is sufficiently trained to produce suggestions agreeable to the user.</em> 
 </div>
 
 
-## When should the user do when QA's classifier is not be able to give a perfect prediction?
+## When should the user do when QA's classifier cannot give a perfect prediction?
 ---
-The essential purposes of QA are to help pathoglist and doctors to rapidly bootsstrop annotations so that they could 
-start post annotation studies (e.g, biomarker analysis). At the same time, these annotations could be provided as training data for future studies in the community.
-It is mostly imploosible to train a perfect model with very limited amount of data in a short period of time.
+Quick Annotator is not designed to train a perfect histologic deep learning model. However, QA's essential purposes are to help pathologists and doctors rapidly bootstrap annotations so that they could start post annotation studies (e.g., biomarker analysis). Simultaneously, these annotations could be provided as training data for future studies in the community. It is mostly impossible to train a perfect model with a minimal amount of data in a short period of time.
+
+It is important to note that the user is the final arbiter of an acceptable annotation and always has the ability to manually adjust any pixel they are in disagreement with. We provide a demo of a QA's classifier that gives a *near* perfect suggestion, and the user only needs to make the minimal manual correction before accepting.
