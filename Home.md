@@ -1,5 +1,5 @@
 # Welcome to the Quick Annotator wiki
-QA's Wiki is complete documentation that explains how to use this tool and the reasons behind it. 
+Quick Annotator's (QA) Wiki is complete documentation that explains how to use this tool and the reasons behind it. 
 Here is the catalog for QA's wiki page:
 - [Quick Annotator Pages](https://github.com/Rexmiao/QA-documentation/wiki/Quick-Annotator-Pages)
 - [User Guide](https://github.com/Rexmiao/QA-documentation/wiki/User-Guide)
