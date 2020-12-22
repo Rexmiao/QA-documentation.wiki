@@ -77,8 +77,8 @@ In our demo, the *Superpixel boundaries* can be toggled by *right-click*.
 
 ![Annotation Page Annotation_Window_Eraser](images/Annotation_Page_Annotation_Window_Eraser.gif)
 
-- <a name="import_annotations"></a> *Import DL result into annotator* (G): When the user has trained a DL classifier to generate suggestions for annotations (white overlay), the user may then *import* the classifier’s suggestions into the annotation window and edit.
-- *Upload complete annotation* (H): The user can *upload* the annotated patches into *training* or *testing* dataset. These datasets will be used for training deep learning (DL) classifiers. See more about *Retrain DL* [here](#Retrain_DL)
+- <a name="import_annotations"></a> *Import DL result into annotator* (G): *Import* button is on the right of *Eraser*. When the user has trained a DL classifier to generate suggestions for annotations (white overlay), the user may then *import* the classifier’s suggestions into the annotation window and edit.
+- *Upload complete annotation* (H): The user can *upload* the annotated patches into *training* or *testing* dataset. These datasets will be used for training deep learning (DL) classifiers. See more about *Retrain DL* [here](#Retrain_DL).
 
 ![Annotation Page Annotation_Window_Import](images/Annotation_Page_Annotation_Window_Import.gif)
 
