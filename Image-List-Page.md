@@ -10,7 +10,7 @@ In *Image List Page*, the user could view the thumbnail images in the projects t
 After dividing WSIs into smaller image tiles, the user uploads them into QA  in *1. Drop files here or click to upload*.
 
 #### Notification Window: 
-Red boxed rectangle is the *Notification Window* where QA provides notification logs for status updates. QA's other web pages employ this feature as well.
+The red boxed rectangle is the *Notification Window* where QA provides notification logs for status updates. QA's other web pages employ this feature as well.[asfd](#Superpixels)
 
 ![Image_List_Page_UI](images/Image_List_Page_UI.png)
 
