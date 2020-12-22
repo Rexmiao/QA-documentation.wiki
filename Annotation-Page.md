@@ -1,5 +1,6 @@
 ### Annotation Page UI
-User makes annotations on this page. To aid in this process, a number of common image annotation tools are provided, such as brushes and erasers of various sizes, along with polygon style annotation tools and region filling tools. A deep learning model 
+*Annotation Page UI* mainly consists of [Navigation Bar](#Navigation_Bar)(red rectangle), [Notification Window](https://github.com/Rexmiao/QA-documentation/wiki/Image-List-Page#notification-window), [Information Window](#Information_Window)(blue rectangle), [Annotation Winodw](#Annotation_Window)(green rectangle), and the image tile. 
+The user makes annotations on this page. To aid in this process, a number of common image annotation tools are provided, such as brushes and erasers of various sizes, along with polygon style annotation tools and region filling tools. A deep learning model 
 can be trained after a certain amount of training and testing samples are added to the dataset. 
 The webpage will update to show the deep learning output. User switches layers to view or hide the annotation/prediction result.
 We are presenting a brief introduction to each function.
