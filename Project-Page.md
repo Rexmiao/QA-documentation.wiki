@@ -9,9 +9,9 @@ The users could view *Creation date&time*, *number of images*, *model iteration 
 - Model iteration \#: Let *N* refer to *Model iteration \#*. "N = -1" indicates that an autoencoder has not been initialized. See more about [autoencoder](https://github.com/Rexmiao/QA-documentation/wiki/Image-List-Page#retrain-model-0). "N = 0" indicates that an autoencoder is available for the project. After uploading images and making annotations, the user could train a classifier that gives suggestions for annotations. *Model iteration \#*, *N > 0*, indicates the N<sup>th</sup> the deep learning model that the user has trained. 
 - Object #: *Object #* indicates the number of annotated objects at the project level. 
 
-Quick Annotator *Project Page* provides a hyperlink to our Laboratory, [CCIPD](https://engineering.case.edu/centers/ccipd/). The users are welcomed to check our latest update.
+QA *Project Page* provides a hyperlink to our Laboratory, [CCIPD](https://engineering.case.edu/centers/ccipd/). The users are welcomed to check our latest update.
 
-Here is an animation show how a user create a new project in Quick Annotator.
+Here is an animation show how a user create a new project in QA.
 <div align="center">
     <img src="images/Create_Project.gif"/>
 </div>
