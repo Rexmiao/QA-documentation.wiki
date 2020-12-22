@@ -11,7 +11,7 @@ The users could view *Creation date&time*, *number of images*, *model iteration 
 
 QA *Project Page* provides a hyperlink to our Laboratory, [CCIPD](https://engineering.case.edu/centers/ccipd/). The users are welcomed to check our latest update.
 
-Here is an animation show how a user create a new project in QA.
+Here is an animation to show how a user create a new project in QA.
 <div align="center">
     <img src="images/Create_Project.gif"/>
 </div>
