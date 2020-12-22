@@ -24,6 +24,7 @@ However, we received feedbacks that many *Windows* users had difficulty in *Open
 <div align="center">
     <img src="images/OpenSlide_SystemPath.png"/>
 </div>
+
 ## What kind of efficiency growth should a user expect when using the quick annotator?
 ---
 The efficiency improvements of QA differs from the histologic structures that use employs. 
