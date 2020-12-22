@@ -15,7 +15,7 @@ having many annotations in the data set. That is why we designed our selection r
 - We assume each patch is a size 256 x 256. Annotating 1 patch of 512 x 512 is equivalent to annotating 4 patches of 256 x 256.
 - When the digital slides are of excellent quality, we could change *2* in the 2^(n-1) to a larger integer. In this case, the user would expect the behavior of the classifier 
 converges faster.
-- The future versions of QA will automate this process.
+- The future version of QA will automate this process.
 
 
 
@@ -23,7 +23,7 @@ converges faster.
 QA provided an embedding plot, helping to select patches for annotation dispersed in the model space. Selecting these patches could help
 the classifier performs more robustly.
 
-Another way to choose regions is to select the false positive regions of predictions to annotate.
+Another way to choose regions is to select the false positive or negative regions of predictions to annotate.
 
 ## 4. How to set numepochs in the training process?
 QA employs u-net modeling. The user could set the numepoch in the *config.ini* file. QA also provides the options for setting *num_epochs_earlystop*, the early stop epoch number, so the model would stop training when reaching early stop criteria. 
