@@ -54,5 +54,6 @@ It is important to note that the user is the final arbiter of an acceptable anno
 
 <div align="center">
     <img src="images/FAQ_Tubule_Annotation.gif"/>
+
 <em>A user is annotating colon tubules image slides.</em> 
 </div>
