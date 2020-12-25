@@ -59,18 +59,19 @@ After annotating at least 2 patches (1 *Training* and 1 *Testing*), the user can
 The followings are the introductions to each function in the annotation window toolbar. Each function has a specialized hot
 the key which helps users annotate.
 
-There are 12 function buttons in *Annotation Window*: <img src="images/pencil.png" style="display: inline-block;"  width="15"/> [*Freehand* (A)](#Freehand)
-<img src="images/magicwand.png" style="display: inline-block;"  width="20"/> [*Superpixels* (S)](#Superpixels)
-<img src="images/flood.png" style="display: inline-block;"  width="20"/> asdf
-<img src="images/eraser.png" style="display: inline-block;"  width="20"/> asdf
-<img src="images/import.png" style="display: inline-block;"  width="20"/> asdf
-<img src="images/upload.png" style="display: inline-block;"  width="20"/> asdf
-<img src="images/positive.png" style="display: inline-block;"  width="20"/> asdf
-<img src="images/negative.png" style="display: inline-block;"  width="20"/> asdf
-<img src="images/unknown.png" style="display: inline-block;"  width="20"/> asdf
-<img src="images/undo.png" style="display: inline-block;"  width="20"/> asdf
-<img src="images/redo.png" style="display: inline-block;"  width="20"/> asdf
-<img src="images/reset.png" style="display: inline-block;"  width="20"/> 
+There are 12 function buttons in *Annotation Window*: <img src="images/pencil.png" style="display: inline-block;"  width="15"/> [*Freehand* (A)](#Freehand),
+<img src="images/magicwand.png" style="display: inline-block;"  width="20"/> [*Superpixels* (S)](#Superpixels),
+<img src="images/flood.png" style="display: inline-block;"  width="20"/> [*Flood fill* (D)](#Flood_fill),
+<img src="images/eraser.png" style="display: inline-block;"  width="20"/> [*Eraser* (F)](#Eraser),
+<img src="images/import.png" style="display: inline-block;"  width="20"/> [*Import DL result into annotator* (G)](#import_annotations),
+<img src="images/upload.png" style="display: inline-block;"  width="20"/> [*Upload complete annotation* (H)](#Upload_complete_annotation),
+<img src="images/positive.png" style="display: inline-block;"  width="20"/> [*Annotate positive region* (Z)](#Annotate_positive_region),
+<img src="images/negative.png" style="display: inline-block;"  width="20"/> [*Annotate negative region* (X)](#Annotate_positive_region),
+<img src="images/unknown.png" style="display: inline-block;"  width="20"/> [*Annotate unknown region* (C)](#Annotate_positive_region),
+<img src="images/undo.png" style="display: inline-block;"  width="20"/> [*Undo* (V)](#Undo),
+<img src="images/redo.png" style="display: inline-block;"  width="20"/> [*Redo* (B)](#Undo), 
+<img src="images/reset.png" style="display: inline-block;"  width="20"/> [*Reset* (N)](#Undo).
+
 - *Freehand* (A)<a name="Freehand"></a>: in *Freehand* mode, the user can delineate the boundary of the primitives by moving the mouse 
 
 ![Annotation Page Annotation_Window_Freehand](images/Annotation_Page_Annotation_Window_Freehand.gif)
