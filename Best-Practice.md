@@ -4,7 +4,7 @@ In QA's *Best Practice*, we tell users how to use QA when annotating digital pat
 ## 1. What magnification of images should be uploaded?
 Theoretically, users could upload the image slides of any magnification. However, we recommend dividing the WSIs of different primitives into different magnifications to get the best segmentation result. 40X is recommended for small scales tissues like cell nuclei, lymphocytes, and glomeruli. 10X is recommended for medium scale tissue like tubules. 5X is recommended for large scale tissues like epithelium and stroma. In general, the larger the tissue scale is, the smaller the magnification is. Improper magnification would confuse the classifier.
 
-Different layers of WSIs have different magnifications, depending on the base magnification that the image was scanned at, and the way in which the scanner stores the pyramids. 
+Different layers of WSIs have different magnifications, depending on the base magnification that the image was scanned at and how the scanner stores the pyramids. 
 
 Please check *OpenSlide Python* documentation for more details @ *https://openslide.org/api/python/#*
 
@@ -34,3 +34,18 @@ Another way to choose regions is to select the false positive or negative region
 ## 4. How to set numepochs in the training process?
 QA employs u-net modeling. The user could set the numepoch in the *config.ini* file. QA also provides the options for setting *num_epochs_earlystop*, the early stop epoch number, so the model would stop training when reaching early stop criteria. 
 (e.g., the model is already convergent)
+
+## 5. When should the user use QA, and when should the user not to use QA?
+---
+Before answering this question, we want to provide some supplemental discussion about why we have this question. The user would like to train a deep learning model giving suggestions for annotations that perfectly match up with manual results. It would be impossible to get such models within an ideal amount of time due to the limitation of annotation data and computation power capacity. Nevertheless, QA is not designed to train a perfect histologic deep learning model. However, QA's essential purposes are to help pathologists and doctors rapidly bootstrap annotations so that they could start post annotation studies (e.g., biomarker analysis). Simultaneously, these annotations could be provided as training data for future studies in the community. 
+
+AS mentioned in the [Workflow Chart](https://github.com/Rexmiao/QA-documentation/wiki/Worflow-Chart), the user would start to largely accept prediction results to modify with minor edition after getting a sophisticated model. Therefore, the user needs to decide when to stop using QA to train the deep learning model and start to focus on the annotation process. It is important to note that the user is the final arbiter of an acceptable annotation and always has the ability to manually adjust any pixel they are in disagreement with. When should the user stop training and focusing on the annotation?
+
+1. This is the most frequent case when the user should start to focus on annotations. The user should stop training when the model performs well enough to make only minor modifications before submission. Therefore, the user would not want to spend too much time improving marginal performance. The efficiency improvement of the new model would not compensate for the time spent on training. We provide a demo of a QA's classifier that gives a *near* perfect suggestion, and the user only needs to make the minimal manual correction before accepting. In the below example, the user only needs to make minor modifications for the deep learning suggestions result before submitting. However, it would take too much time to train a new model while improving minimal performance.
+<div align="center">
+    <img src="images/FAQ_Tubule_Annotation.gif"/>
+
+<em>A user is annotating colon tubules image slides.</em> 
+</div>
+
+2. The user should focus on making annotations when the image is obviously an outlier. QA's deep learning model would be confused if the image is dissimilar with the images of the training data.
