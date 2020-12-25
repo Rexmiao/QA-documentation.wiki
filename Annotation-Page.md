@@ -56,10 +56,8 @@ After annotating at least 2 patches (1 *Training* and 1 *Testing*), the user can
 
 ![Annotation Page Annotation_Window](images/Annotation_Page_Annotation_Window.png)
 
-The followings are the introductions to each function in the annotation window toolbar. Each function has a specialized hot
-the key which helps users annotate.
 
-There are 12 function buttons in *Annotation Window*: <img src="images/pencil.png" style="display: inline-block;"  width="15"/> [*Freehand* (A)](#Freehand),
+The follows are 12 function buttons in *Annotation Window* with associated hot keys and hyperlinks to detailed introductions: <img src="images/pencil.png" style="display: inline-block;"  width="20"/> [*Freehand* (A)](#Freehand),
 <img src="images/magicwand.png" style="display: inline-block;"  width="20"/> [*Superpixels* (S)](#Superpixels),
 <img src="images/flood.png" style="display: inline-block;"  width="20"/> [*Flood fill* (D)](#Flood_fill),
 <img src="images/eraser.png" style="display: inline-block;"  width="20"/> [*Eraser* (F)](#Eraser),
@@ -70,7 +68,7 @@ There are 12 function buttons in *Annotation Window*: <img src="images/pencil.pn
 <img src="images/unknown.png" style="display: inline-block;"  width="20"/> [*Annotate unknown region* (C)](#Annotate_positive_region),
 <img src="images/undo.png" style="display: inline-block;"  width="20"/> [*Undo* (V)](#Undo),
 <img src="images/redo.png" style="display: inline-block;"  width="20"/> [*Redo* (B)](#Undo), 
-<img src="images/reset.png" style="display: inline-block;"  width="20"/> [*Reset* (N)](#Undo).
+<img src="images/reset.png" style="display: inline-block;"  width="20"/> [*Reset* (N)](#Undo). 
 
 - *Freehand* (A)<a name="Freehand"></a>: in *Freehand* mode, the user can delineate the boundary of the primitives by moving the mouse 
 
