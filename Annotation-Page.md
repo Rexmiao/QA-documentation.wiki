@@ -57,16 +57,16 @@ After annotating at least 2 patches (1 *Training* and 1 *Testing*), the user can
 ![Annotation Page Annotation_Window](images/Annotation_Page_Annotation_Window.png)
 
 
-The follows are 12 function buttons in *Annotation Window* with associated hot keys and hyperlinks to detailed introductions: <img src="images/pencil.png" style="display: inline-block;"  width="20"/> [*Freehand* (A)](#Freehand),
-<img src="images/magicwand.png" style="display: inline-block;"  width="20"/> [*Superpixels* (S)](#Superpixels),
-<img src="images/flood.png" style="display: inline-block;"  width="20"/> [*Flood fill* (D)](#Flood_fill),
-<img src="images/eraser.png" style="display: inline-block;"  width="20"/> [*Eraser* (F)](#Eraser),
-<img src="images/import.png" style="display: inline-block;"  width="20"/> [*Import DL result into annotator* (G)](#import_annotations),
-<img src="images/upload.png" style="display: inline-block;"  width="20"/> [*Upload complete annotation* (H)](#Upload_complete_annotation),
-<img src="images/positive.png" style="display: inline-block;"  width="20"/> [*Annotate positive region* (Z)](#Annotate_positive_region),
-<img src="images/negative.png" style="display: inline-block;"  width="20"/> [*Annotate negative region* (X)](#Annotate_positive_region),
-<img src="images/unknown.png" style="display: inline-block;"  width="20"/> [*Annotate unknown region* (C)](#Annotate_positive_region),
-<img src="images/undo.png" style="display: inline-block;"  width="20"/> [*Undo* (V)](#Undo),
+The follows are 12 function buttons in *Annotation Window* with associated hot keys and hyperlinks to detailed introductions: <img src="images/pencil.png" style="display: inline-block;"  width="20"/> [*Freehand* (A)](#Freehand), 
+<img src="images/magicwand.png" style="display: inline-block;"  width="20"/> [*Superpixels* (S)](#Superpixels), 
+<img src="images/flood.png" style="display: inline-block;"  width="20"/> [*Flood fill* (D)](#Flood_fill), 
+<img src="images/eraser.png" style="display: inline-block;"  width="20"/> [*Eraser* (F)](#Eraser), 
+<img src="images/import.png" style="display: inline-block;"  width="20"/> [*Import DL result into annotator* (G)](#import_annotations), 
+<img src="images/upload.png" style="display: inline-block;"  width="20"/> [*Upload complete annotation* (H)](#Upload_complete_annotation), 
+<img src="images/positive.png" style="display: inline-block;"  width="20"/> [*Annotate positive region* (Z)](#Annotate_positive_region), 
+<img src="images/negative.png" style="display: inline-block;"  width="20"/> [*Annotate negative region* (X)](#Annotate_positive_region), 
+<img src="images/unknown.png" style="display: inline-block;"  width="20"/> [*Annotate unknown region* (C)](#Annotate_positive_region), 
+<img src="images/undo.png" style="display: inline-block;"  width="20"/> [*Undo* (V)](#Undo), 
 <img src="images/redo.png" style="display: inline-block;"  width="20"/> [*Redo* (B)](#Undo), 
 <img src="images/reset.png" style="display: inline-block;"  width="20"/> [*Reset* (N)](#Undo). 
 
