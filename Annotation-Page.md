@@ -59,8 +59,8 @@ After annotating at least 2 patches (1 *Training* and 1 *Testing*), the user can
 The followings are the introductions to each function in the annotation window toolbar. Each function has a specialized hot
 the key which helps users annotate.
 
-This is a demo of in line bolocl. <img src="images/pencil.png" style="display: inline-block;"  width="15"/> 
-<img src="images/magicwand.png" style="display: inline-block;"  width="20"/> asf
+There are 12 function buttons in *Annotation Window*: <img src="images/pencil.png" style="display: inline-block;"  width="15"/> [*Freehand* (A)](#Freehand)
+<img src="images/magicwand.png" style="display: inline-block;"  width="20"/> [*Superpixels* (S)](#Superpixels)
 <img src="images/flood.png" style="display: inline-block;"  width="20"/> asdf
 <img src="images/eraser.png" style="display: inline-block;"  width="20"/> asdf
 <img src="images/import.png" style="display: inline-block;"  width="20"/> asdf
@@ -71,7 +71,7 @@ This is a demo of in line bolocl. <img src="images/pencil.png" style="display: i
 <img src="images/undo.png" style="display: inline-block;"  width="20"/> asdf
 <img src="images/redo.png" style="display: inline-block;"  width="20"/> asdf
 <img src="images/reset.png" style="display: inline-block;"  width="20"/> 
-- *Freehand* (A): in *Freehand* mode, the user can delineate the boundary of the primitives by moving the mouse 
+- *Freehand* (A)<a name="Freehand"></a>: in *Freehand* mode, the user can delineate the boundary of the primitives by moving the mouse 
 
 ![Annotation Page Annotation_Window_Freehand](images/Annotation_Page_Annotation_Window_Freehand.gif)
 
@@ -82,23 +82,23 @@ In our demo, the *Superpixel boundaries* can be toggled by *right-click*.
 
 ![Annotation Page Annotation_Window_Superpixel](images/Annotation_Page_Annotation_Window_Superpixel.gif)
 
-- *Flood fill* (D): The user can annotate a closed set of images with one click in *Flood fill* mode.
+- *Flood fill* (D)<a name="Flood_fill"></a>: The user can annotate a closed set of images with one click in *Flood fill* mode.
 
 ![Annotation Page Annotation_Window_Flood](images/Annotation_Page_Annotation_Window_Flood.gif)
 
-- *Eraser* (F): The user can de-annotated pixels with erasers of different sizes provided in *Eraser* mode.
+- *Eraser* (F)<a name="Eraser"></a>: The user can de-annotated pixels with erasers of different sizes provided in *Eraser* mode.
 
 ![Annotation Page Annotation_Window_Eraser](images/Annotation_Page_Annotation_Window_Eraser.gif)
 
-- <a name="import_annotations"></a> *Import DL result into annotator* (G): *Import* button is on the right of *Eraser*. When the user has trained a DL classifier to generate suggestions for annotations (white overlay), the user may then *import* the classifier’s suggestions into the annotation window and edit.
-- *Upload complete annotation* (H): The user can *upload* the annotated patches into *training* or *testing* dataset. These datasets will be used for training deep learning (DL) classifiers. See more about *Retrain DL* [here](#Retrain_DL).
+- *Import DL result into annotator* (G)<a name="import_annotations"></a>: *Import* button is on the right of *Eraser*. When the user has trained a DL classifier to generate suggestions for annotations (white overlay), the user may then *import* the classifier’s suggestions into the annotation window and edit.
+- *Upload complete annotation* (H)<a name="Upload_complete_annotation"></a>: The user can *upload* the annotated patches into *training* or *testing* dataset. These datasets will be used for training deep learning (DL) classifiers. See more about *Retrain DL* [here](#Retrain_DL).
 
 ![Annotation Page Annotation_Window_Import](images/Annotation_Page_Annotation_Window_Import.gif)
 
 
-- *Annotate positive region* (Z), *Annotate negative region* (X), and *Annotate Unknown region* (C): Under these modes, 
+- *Annotate positive region* (Z)<a name="Annotate_positive_region"></a>, *Annotate negative region* (X), and *Annotate Unknown region* (C): Under these modes, 
 the user could annotate pixels with different labels. The user annotates regions of interest as *positive region*, marking non-primitive regions as *negative region*. QA also provides the option of marking an area as an *unknown region* when users could not identify a region.
-- *Undo* (V), *Redo* (B), and *Reset* (N): QA also keeps track of the user's annotation operations. Therefore, the user could
+- *Undo* (V), *Redo* (B), and *Reset* (N)<a name="Undo"></a>: QA also keeps track of the user's annotation operations. Therefore, the user could
 easily *Redo*, or *Undo* any annotations if annotating some unintended areas. Also, the user can remove all annotations in the annotation window by the *Reset* button.
  
 ![Annotation Page Annotation_Window_Redo_Undo](images/Annotation_Page_Annotation_Window_Redo_Undo.gif)
