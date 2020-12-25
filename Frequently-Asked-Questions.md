@@ -46,7 +46,7 @@ corresponds to small, medium, and large scales tissues.
 </div>
 
 
-## When should the user do when QA's classifier cannot give a perfect prediction?
+## What should the user do when QA's classifier cannot give a perfect prediction?
 ---
 Quick Annotator is not designed to train a perfect histologic deep learning model. However, QA's essential purposes are to help pathologists and doctors rapidly bootstrap annotations so that they could start post annotation studies (e.g., biomarker analysis). Simultaneously, these annotations could be provided as training data for future studies in the community. It is mostly impossible to train a perfect model with a minimal amount of data in a short period of time.
 
