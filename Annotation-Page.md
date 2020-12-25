@@ -58,6 +58,9 @@ After annotating at least 2 patches (1 *Training* and 1 *Testing*), the user can
 
 The followings are the introductions to each function in the annotation window toolbar. Each function has a specialized hot
 the key which helps users annotate.
+
+This is a demo of in line bolocl. <img src="images/pencil.png" style="display: inline-block; margin: 0" /> asdfasdf
+
 - *Freehand* (A): in *Freehand* mode, the user can delineate the boundary of the primitives by moving the mouse 
 
 ![Annotation Page Annotation_Window_Freehand](images/Annotation_Page_Annotation_Window_Freehand.gif)
