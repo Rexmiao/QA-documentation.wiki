@@ -59,8 +59,18 @@ After annotating at least 2 patches (1 *Training* and 1 *Testing*), the user can
 The followings are the introductions to each function in the annotation window toolbar. Each function has a specialized hot
 the key which helps users annotate.
 
-This is a demo of in line bolocl. <img src="images/pencil.png" style="display: inline-block;"  width="20"/> asdfasdf
-
+This is a demo of in line bolocl. <img src="images/pencil.png" style="display: inline-block;"  width="15"/> 
+<img src="images/magicwand.png" style="display: inline-block;"  width="20"/> asf
+<img src="images/flood.png" style="display: inline-block;"  width="20"/> asdf
+<img src="images/eraser.png" style="display: inline-block;"  width="20"/> asdf
+<img src="images/import.png" style="display: inline-block;"  width="20"/> asdf
+<img src="images/upload.png" style="display: inline-block;"  width="20"/> asdf
+<img src="images/positive.png" style="display: inline-block;"  width="20"/> asdf
+<img src="images/negative.png" style="display: inline-block;"  width="20"/> asdf
+<img src="images/unknown.png" style="display: inline-block;"  width="20"/> asdf
+<img src="images/undo.png" style="display: inline-block;"  width="20"/> asdf
+<img src="images/redo.png" style="display: inline-block;"  width="20"/> asdf
+<img src="images/reset.png" style="display: inline-block;"  width="20"/> 
 - *Freehand* (A): in *Freehand* mode, the user can delineate the boundary of the primitives by moving the mouse 
 
 ![Annotation Page Annotation_Window_Freehand](images/Annotation_Page_Annotation_Window_Freehand.gif)
