@@ -5,7 +5,7 @@ Here is the catalog for QA's wiki page:
 - [User Guide](https://github.com/Rexmiao/QA-documentation/wiki/User-Guide)
 - [Frequently Asked Questions](https://github.com/Rexmiao/QA-documentation/wiki/Frequently-Asked-Questions)
 
-![Project_Page_UI](images/pencil.png)
+
 ![Project_Page_UI](images/Project_Page_UI.png)
 ## Download
 You can download Quick Annotator from the [Latest Release](https://github.com/Rexmiao/QA-documentation) page
