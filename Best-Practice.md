@@ -36,12 +36,13 @@ QA employs u-net modeling. The user could set the numepoch in the *config.ini* f
 (e.g., the model is already convergent)
 
 ## 5. When should the user not use QA? 
-In those cases where very few structures of interest are present, such as delineating a single large epithelium region or very few objects in one slide, there is likely minimal value in employing QA. The efficiency improvement would not compensate for the time the user spends on training and has an overall lower annotating efficiency if using QA's training. In this case, the slides should be annotated manually by QA's [freehand tool](https://github.com/Rexmiao/QA-documentation/wiki/Annotation-Page#Freehand) or other annotation tools. Here is an example of annotating large epithelium regions by using QA's *freehand tool*. The structure of this image slide is very simple, and there are 2 regions of interest needed to be annotated.
+Quick Annotator provides its speed efficiently by reducing the interaction time per object. As such, in cases where very few structures of interest are present, such as delineating a hand full of tumor regions on whole slide images, there is likely minimal value in employing QA. The efficiency improvement afforded by QA would not compensate for the time the user spends in setting up the tool, importing the data, training, and applying the models.
 <div align="center">
     <img src="images/When_Not_Use_QA.gif"/>
 
 <em>A user is annotating large epithelium regions. There is minimal value to employ QA.</em> 
 </div>
+In cases like these, it is likely that the slides could be annotated more efficiently by manually doing so using tools such as [QuPath](https://github.com/qupath/qupath).
 
 ## 6. When should the user focus on making annotation rather than training the model?
 ---
