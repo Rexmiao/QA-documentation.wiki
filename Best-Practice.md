@@ -42,7 +42,7 @@ Quick Annotator provides its speed efficiently by reducing the interaction time 
 
 <em>A user is annotating large epithelium regions. There is minimal value to employ QA.</em> 
 </div>
-In cases like these, it is likely that the slides could be annotated more efficiently by manually doing so using tools such as [QuPath](https://github.com/qupath/qupath).
+In cases like these, it is likely that the slides could be annotated more efficiently by manually doing so using tools such as [QuPath](https://github.com/Rexmiao/QA-documentation/wiki/Frequently-Asked-Questions#when-should-the-user-retrain-the-autoencoder-)
 
 ## 6. When should the user focus on making annotation rather than training the model?
 ---
