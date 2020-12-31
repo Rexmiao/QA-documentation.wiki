@@ -42,8 +42,9 @@ Quick Annotator provides its speed efficiently by reducing the interaction time 
 
 <em>A user is annotating large epithelium regions. There is minimal value to employ QA.</em> 
 </div>
-In cases like these, it is likely that the slides could be annotated more efficiently by manually doing so using tools such as [QuPath](https://github.com/Rexmiao/QA-documentation/wiki/Frequently-Asked-Questions#when-should-the-user-retrain-the-autoencoder-)
-
+In cases like these, it is likely that the slides could be annotated more efficiently by manually doing so using tools such as [herh](https://github.com/Rexmiao/QA-documentation/wiki/Frequently-Asked-Questions#when-should-the-user-retrain-the-autoencoder-)
+asdf
+asdf
 ## 6. When should the user focus on making annotation rather than training the model?
 ---
 This is a continuing discussion of the previous question. Before answering this question, we want to provide some supplemental discussion about why we have this question. The user would like to train a deep learning model giving suggestions for annotations that perfectly match up with manual results. It would be impossible to get such models within an ideal amount of time due to the limitation of annotation data and computation power capacity. Nevertheless, QA is not designed to train a perfect histologic deep learning model. However, QA's essential purposes are to help pathologists and doctors rapidly bootstrap annotations so that they could start post annotation studies (e.g., biomarker analysis). Simultaneously, these annotations could be provided as training data for future studies in the community. 
