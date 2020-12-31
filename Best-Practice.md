@@ -42,6 +42,7 @@ Quick Annotator provides its speed efficiently by reducing the interaction time 
 
 <em>A user is annotating large epithelium regions. There is minimal value to employ QA.</em> 
 </div>
+
 In cases like these, it is likely that the slides could be annotated more efficiently by manually doing so using tools such as [herh](https://github.com/Rexmiao/QA-documentation/wiki/Frequently-Asked-Questions#when-should-the-user-retrain-the-autoencoder-)
 asdf
 asdf
