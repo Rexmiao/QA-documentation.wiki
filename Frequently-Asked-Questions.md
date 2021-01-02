@@ -47,6 +47,10 @@ corresponds to small, medium, and large scales tissues.
 
 ## When should the user retrain the autoencoder?
 ---
-The autoencoder(model 0) considers as the starting point of the training process, which affects the overall trained performance. In the *Image List Page*, QA has a function *(Re)train Model 0*. The user would like to update the autoencoder when needed. For example, the user employs QA to finish annotations to 30 image slides and upload another 30 image tiles. The user could update the autoencoder if he/she believes the newly uploaded images are dissmilliar enough.
+The autoencoder(model 0) considers as the starting point of the training process, which affects the overall trained performance. In the *Image List Page*, QA has a function *(Re)train Model 0*. The user would like to update the autoencoder when needed. For example, the user employs QA to finish annotations to 30 image slides and upload another 30 image tiles. The user could update the autoencoder if he/she believes the newly uploaded images are dissimilar enough.
 
 It could be used for troubleshooting by retraining the autoencoder. The autoencoder is designed to be the optimized starting point for deep learning training, but it is still possible (even unlikely) that the autoencoder is not well generated. For example,  when working on a verified dataset, the user uploads many well-delineated annotations, but the prediction suggestion is worse than the expectation. This is probably because autoencoder is not well generated, affecting the training process.
+
+## How to do import existed annotations?
+---
+QA currently does not support importing existed annotations from the user interface. However, users have access to all components of the systems and the users could manually put the existed annotation mask to the corresponding folders. The masks need to be binary to be viewed in QA and the file name should be saved as *{imageName}_mask.png*.
