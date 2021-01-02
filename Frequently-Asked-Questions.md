@@ -54,3 +54,7 @@ It could be used for troubleshooting by retraining the autoencoder. The autoenco
 ## How to do import existed annotations?
 ---
 QA currently does not support importing existed annotations from the user interface. However, users have access to all components of the systems and the users could manually put the existed annotation mask to the corresponding folders. The masks need to be binary to be viewed in QA and the file name should be saved as *{imageName}_mask.png*.
+```
+   projects\{projectName}\mask\{imageName}_mask.png
+```
+ 
