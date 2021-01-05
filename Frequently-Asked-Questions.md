@@ -55,9 +55,9 @@ It could be used for troubleshooting by retraining the autoencoder. The autoenco
 ---
 QA currently does not support importing existed annotations from the user interface. However, QA does provide a python script that imports existed annotation into QA's project. When running this script, the existed annotations will be imported to a QA's server that is currently running with a specified server address. Therefore, some advanced users need to specify the *--server* parameter if they are running multiple Quick Annotator applications simultaneously.
 
-Open *cli* folder and use *rest_workflow_example_cli.py* to import existed annotations to QA's Project. Here is a basic usage tutorial.
+Open *cli* folder and use *import_annotations_cli.py* to import existed annotations to QA's Project. Here is a basic usage tutorial.
 ```
-E:\Study\Research\QA\GithubQA\QuickAnnotator\cli>python rest_workflow_example_cli.py --help
+E:\Study\Research\QA\GithubQA\QuickAnnotator\cli>python import_annotations_cli.py --help
 usage: rest_workflow_example_cli.py [-h] [-s SERVER] -n PROJNAME [-p PATCHSIZE]
                                  [-r STRIDE] [-t TRAINPERCENT] [-b]
                                  [input_pattern [input_pattern ...]]
@@ -82,5 +82,5 @@ optional arguments:
                         Percet of ROIs to use for training, default .8
   -b, --bgremove        Don't create ROI if patch is mostly white
 ```
-Note: The *rest_workflow_example_cli.py* imports existed annotations and extracts them into smaller patches (*PATCHSIZE*) ready for training DL models. Thus these patches will be assigned into *training* or *testing* sets according to a percentage, *TRAINPERCENT*.
+Note: The *import_annotations_cli.py* imports existed annotations and extracts them into smaller patches (*PATCHSIZE*) ready for training DL models. Thus these patches will be assigned into *training* or *testing* sets according to a percentage, *TRAINPERCENT*.
  
