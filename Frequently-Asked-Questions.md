@@ -53,7 +53,7 @@ It could be used for troubleshooting by retraining the autoencoder. The autoenco
 
 ## How to do import existed annotations?
 ---
-QA currently does not support importing existed annotations from the user interface. However, QA does provide a python script that imports existed annotation into QA's project. When running this script, the existed annotations will be imported to a QA's server that is currently running with a specified server address. Therefore, some advanced user needs to specify the *--server* parameter if they are running multiple Quick Annotator applications simultaneously.
+QA currently does not support importing existed annotations from the user interface. However, QA does provide a python script that imports existed annotation into QA's project. When running this script, the existed annotations will be imported to a QA's server that is currently running with a specified server address. Therefore, some advanced users need to specify the *--server* parameter if they are running multiple Quick Annotator applications simultaneously.
 
 Open *cli* folder and use *import_annotations_cli.py* to import existed annotations to QA's Project. Here is a basic usage tutorial.
 ```
