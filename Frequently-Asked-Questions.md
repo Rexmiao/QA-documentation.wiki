@@ -82,4 +82,5 @@ optional arguments:
                         Percet of ROIs to use for training, default .8
   -b, --bgremove        Don't create ROI if patch is mostly white
 ```
+Note: The *import_annotations_cli.py* imports existed annotations and extracts them into smaller patches (*PATCHSIZE*) ready for training DL models. Thus these patches will be assigned into *training* or *testing* sets according to a percentage, *TRAINPERCENT*.
  
