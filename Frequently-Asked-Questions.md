@@ -53,8 +53,33 @@ It could be used for troubleshooting by retraining the autoencoder. The autoenco
 
 ## How to do import existed annotations?
 ---
-QA currently does not support importing existed annotations from the user interface. However, users have access to all components of the systems and the users could manually put the existed annotation mask to the corresponding folders. The masks need to be binary to be viewed in QA and the file name should be saved as *{imageName}_mask.png*.
+QA currently does not support importing existed annotations from the user interface. However, QA does provide a python script that imports existed annotation into QA's project. When running this script, the existed annotations will be imported to a QA's server that is currently running with a specified server address. Therefore, some advanced user needs to specify the *--server* parameter if they are running multiple Quick Annotator applications simultaneously.
+
+Open *cli* folder and use *import_annotations_cli.py* to import existed annotations to QA's Project. Here is a basic usage tutorial.
 ```
-   projects\{projectName}\mask\{imageName}_mask.png
+E:\Study\Research\QA\GithubQA\QuickAnnotator\cli>python import_annotations_cli.py --help
+usage: import_annotations_cli.py [-h] [-s SERVER] -n PROJNAME [-p PATCHSIZE]
+                                 [-r STRIDE] [-t TRAINPERCENT] [-b]
+                                 [input_pattern [input_pattern ...]]
+
+Import existing images with annotations into quick annotator. Note: Masks are
+expected to be in a subdirectory called "masks"
+
+positional arguments:
+  input_pattern         Input filename pattern (try: *.png)
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -s SERVER, --server SERVER
+                        host with port, default http://localhost:5555
+  -n PROJNAME, --projname PROJNAME
+                        project to create/add to
+  -p PATCHSIZE, --patchsize PATCHSIZE
+                        Patchsize, default 256
+  -r STRIDE, --stride STRIDE
+                        stride between ROIs, default 256
+  -t TRAINPERCENT, --trainpercent TRAINPERCENT
+                        Percet of ROIs to use for training, default .8
+  -b, --bgremove        Don't create ROI if patch is mostly white
 ```
  
