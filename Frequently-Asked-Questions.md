@@ -62,7 +62,8 @@ usage: import_annotations_cli.py [-h] [-s SERVER] -n PROJNAME [-p PATCHSIZE]
                                  [-r STRIDE] [-t TRAINPERCENT] [-b]
                                  [input_pattern [input_pattern ...]]
 
-Import existing images with annotations into quick annotator. Note: Masks are expected to be in a subdirectory called "masks"
+Import existing images with annotations into quick annotator. Note: Masks are
+expected to be in a subdirectory called "masks"
 
 positional arguments:
   input_pattern         Input filename pattern (try: *.png)
